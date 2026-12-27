@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T15:13:26.846Z",
+  "collectedAt": "2026-12-27T15:16:09.558Z",
   "signals": {
     "activemq": {
       "archivedAt": null,
@@ -236,7 +236,7 @@
         "byTopAuthor": 18
       },
       "license": "MIT",
-      "stars": 69687,
+      "stars": 69688,
       "licenseFingerprint": "42daeb297522a234",
       "shutdownNotice": null,
       "charts": {}
@@ -1488,9 +1488,9 @@
     },
     "dagu": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T15:13:18Z",
+      "lastCommitAt": "2026-12-27T15:16:14Z",
       "lastReleaseAt": "2026-12-27T13:47:56Z",
-      "commitsLastYear": 4079,
+      "commitsLastYear": 4085,
       "recentCommits": {
         "sampled": 100,
         "byTopAuthor": 92
@@ -1586,7 +1586,7 @@
         "byTopAuthor": 56
       },
       "license": null,
-      "stars": 163811,
+      "stars": 163812,
       "licenseFingerprint": "bbed2f0e45161821",
       "shutdownNotice": null,
       "charts": {}
@@ -3046,7 +3046,7 @@
         "byTopAuthor": 97
       },
       "license": "GPL-3.0",
-      "stars": 40879,
+      "stars": 40880,
       "licenseFingerprint": "3a5c5821da0302a1",
       "shutdownNotice": null,
       "charts": {}
@@ -3466,7 +3466,7 @@
         "byTopAuthor": 29
       },
       "license": "AGPL-3.0",
-      "stars": 124413,
+      "stars": 124414,
       "licenseFingerprint": "bb3f23195a9d8532",
       "shutdownNotice": null,
       "charts": {}
@@ -5515,7 +5515,7 @@
         "byTopAuthor": 14
       },
       "license": null,
-      "stars": 32233,
+      "stars": 32234,
       "licenseFingerprint": "18e50588100ac0ee",
       "shutdownNotice": null,
       "charts": {}
@@ -5860,7 +5860,7 @@
         "byTopAuthor": 35
       },
       "license": "MIT",
-      "stars": 15535,
+      "stars": 15536,
       "licenseFingerprint": "a3986bd3ebfddc3d",
       "shutdownNotice": null,
       "charts": {}
@@ -6055,7 +6055,7 @@
         "byTopAuthor": 52
       },
       "license": null,
-      "stars": 162233,
+      "stars": 162234,
       "licenseFingerprint": "10d374c490555014",
       "shutdownNotice": null,
       "charts": {}
@@ -6475,7 +6475,7 @@
         "byTopAuthor": 51
       },
       "license": "GPL-3.0",
-      "stars": 49879,
+      "stars": 49881,
       "licenseFingerprint": "41975f0c8346d1a3",
       "shutdownNotice": null,
       "charts": {}
@@ -8280,7 +8280,7 @@
         "byTopAuthor": 9
       },
       "license": "Apache-2.0",
-      "stars": 116488,
+      "stars": 116489,
       "licenseFingerprint": "ee1932feba8e303f",
       "shutdownNotice": null,
       "charts": {}
@@ -8507,21 +8507,6 @@
       "license": null,
       "stars": 4451,
       "licenseFingerprint": "e9b98e637e45fb41",
-      "shutdownNotice": null,
-      "charts": {}
-    },
-    "teamcity": {
-      "archivedAt": null,
-      "lastCommitAt": "2026-12-02T16:25:11Z",
-      "lastReleaseAt": null,
-      "commitsLastYear": 40,
-      "recentCommits": {
-        "sampled": 40,
-        "byTopAuthor": 27
-      },
-      "license": "Apache-2.0",
-      "stars": 112,
-      "licenseFingerprint": "ee1932feba8e303f",
       "shutdownNotice": null,
       "charts": {}
     },
@@ -9009,7 +8994,7 @@
         "byTopAuthor": 56
       },
       "license": "MIT",
-      "stars": 41083,
+      "stars": 41084,
       "licenseFingerprint": "4d66e7c92c83735c",
       "shutdownNotice": null,
       "charts": {}
