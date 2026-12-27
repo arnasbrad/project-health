@@ -1,5 +1,15 @@
-/** What we observed about a project's repository at one point in time. */
-export interface ProjectSignals {
+/** What we observed about a project at one point in time. */
+export interface ProjectSignals extends RepositorySignals {
+  /** Keyed by chart name. */
+  charts: Record<string, ChartSignals>;
+}
+
+export interface ChartSignals {
+  latestVersion: string;
+  deprecated: boolean;
+}
+
+export interface RepositorySignals {
   archivedAt: string | null;
   lastCommitAt: string;
   lastReleaseAt: string | null;

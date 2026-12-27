@@ -1,10 +1,10 @@
 import { readFile } from 'node:fs/promises';
 import { text } from 'node:stream/consumers';
-import { loadCatalog } from './catalog/catalog.ts';
+import { loadCatalog } from './catalog/load.ts';
 import { checkManifest } from './check.ts';
 import { renderText } from './report/text.ts';
 import { collectSignals } from './signals/collect.ts';
-import { fetchSignals } from './signals/github.ts';
+import { createSignalFetcher } from './signals/project.ts';
 import { SnapshotStore } from './snapshots/store.ts';
 
 const USAGE = `Usage:
@@ -31,7 +31,7 @@ async function collect(): Promise<number> {
 
   const now = new Date();
   const { projects } = await loadCatalog(catalogPath);
-  const { signals, failures } = await collectSignals(projects, (repo) => fetchSignals(repo, token, now));
+  const { signals, failures } = await collectSignals(projects, createSignalFetcher(token, now));
   for (const { projectId, reason } of failures) console.error(`${projectId}: ${reason}`);
 
   const collected = Object.keys(signals).length;

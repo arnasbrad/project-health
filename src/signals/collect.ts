@@ -12,7 +12,7 @@ export interface Collection {
 /** Fetches signals for all projects; one failing project doesn't stop the rest. */
 export async function collectSignals(
   projects: readonly Project[],
-  fetchOne: (repo: string) => Promise<ProjectSignals>,
+  fetchOne: (project: Project) => Promise<ProjectSignals>,
 ): Promise<Collection> {
   const collection: Collection = { signals: {}, failures: [] };
   const queue = [...projects];
@@ -20,7 +20,7 @@ export async function collectSignals(
   const worker = async () => {
     for (let project = queue.shift(); project; project = queue.shift()) {
       try {
-        collection.signals[project.id] = await fetchOne(project.repo);
+        collection.signals[project.id] = await fetchOne(project);
       } catch (error) {
         collection.failures.push({ projectId: project.id, reason: (error as Error).message });
       }

@@ -18,6 +18,13 @@ test('reads containers at any depth in Kubernetes manifests', async () => {
   ]);
 });
 
+test('reads the Helm chart a resource came from', () => {
+  const pod = (label: string) =>
+    `apiVersion: v1\nkind: Pod\nmetadata:\n  name: x\n  labels:\n    helm.sh/chart: ${label}\nspec:\n  containers:\n    - image: a\n`;
+  assert.deepEqual(readManifest(pod('kube-state-metrics-5.1.0'))[0]?.chart, { name: 'kube-state-metrics', version: '5.1.0' });
+  assert.equal(readManifest(pod('nonsense'))[0]?.chart, undefined);
+});
+
 test('explains how to render Helm and Kustomize sources', () => {
   assert.throws(() => readManifest('kind: Service\nmetadata:\n  name: {{ .Release.Name }}-web\n'), /helm template/);
   assert.throws(() => readManifest('{{- if .Values.on }}\nkind: Service\n{{- end }}\n'), /helm template/);

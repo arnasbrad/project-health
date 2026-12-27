@@ -1,5 +1,743 @@
 [
   {
+    "id": "adguard-home",
+    "name": "AdGuard Home",
+    "repo": "AdguardTeam/AdGuardHome",
+    "images": [
+      "docker.io/adguard/adguardhome"
+    ]
+  },
+  {
+    "id": "adminer",
+    "name": "Adminer",
+    "repo": "vrana/adminer",
+    "images": [
+      "docker.io/library/adminer"
+    ]
+  },
+  {
+    "id": "airflow",
+    "name": "Apache Airflow",
+    "repo": "apache/airflow",
+    "images": [
+      "docker.io/apache/airflow"
+    ]
+  },
+  {
+    "id": "alertmanager",
+    "name": "Alertmanager",
+    "repo": "prometheus/alertmanager",
+    "images": [
+      "docker.io/prom/alertmanager",
+      "quay.io/prometheus/alertmanager"
+    ]
+  },
+  {
+    "id": "argocd",
+    "name": "Argo CD",
+    "repo": "argoproj/argo-cd",
+    "images": [
+      "quay.io/argoproj/argocd"
+    ]
+  },
+  {
+    "id": "audiobookshelf",
+    "name": "Audiobookshelf",
+    "repo": "advplyr/audiobookshelf",
+    "images": [
+      "ghcr.io/advplyr/audiobookshelf"
+    ]
+  },
+  {
+    "id": "authelia",
+    "name": "Authelia",
+    "repo": "authelia/authelia",
+    "images": [
+      "docker.io/authelia/authelia",
+      "ghcr.io/authelia/authelia"
+    ]
+  },
+  {
+    "id": "authentik",
+    "name": "Authentik",
+    "repo": "goauthentik/authentik",
+    "images": [
+      "ghcr.io/goauthentik/server"
+    ]
+  },
+  {
+    "id": "baserow",
+    "name": "Baserow",
+    "repo": "baserow/baserow",
+    "images": [
+      "docker.io/baserow/baserow"
+    ]
+  },
+  {
+    "id": "bookstack",
+    "name": "BookStack",
+    "repo": "BookStackApp/BookStack",
+    "images": [
+      "lscr.io/linuxserver/bookstack"
+    ]
+  },
+  {
+    "id": "caddy",
+    "name": "Caddy",
+    "repo": "caddyserver/caddy",
+    "images": [
+      "docker.io/library/caddy"
+    ]
+  },
+  {
+    "id": "cadvisor",
+    "name": "cAdvisor",
+    "repo": "google/cadvisor",
+    "images": [
+      "gcr.io/cadvisor/cadvisor",
+      "ghcr.io/google/cadvisor"
+    ]
+  },
+  {
+    "id": "cassandra",
+    "name": "Apache Cassandra",
+    "repo": "apache/cassandra",
+    "images": [
+      "docker.io/library/cassandra"
+    ]
+  },
+  {
+    "id": "cert-manager",
+    "name": "cert-manager",
+    "repo": "cert-manager/cert-manager",
+    "images": [
+      "quay.io/jetstack/cert-manager-controller"
+    ]
+  },
+  {
+    "id": "clickhouse",
+    "name": "ClickHouse",
+    "repo": "ClickHouse/ClickHouse",
+    "images": [
+      "docker.io/clickhouse/clickhouse-server"
+    ]
+  },
+  {
+    "id": "cockroachdb",
+    "name": "CockroachDB",
+    "repo": "cockroachdb/cockroach",
+    "images": [
+      "docker.io/cockroachdb/cockroach"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the CockroachDB Software License rather than a standard open source licence",
+        "source": "https://github.com/cockroachdb/cockroach/blob/master/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "consul",
+    "name": "Consul",
+    "repo": "hashicorp/consul",
+    "images": [
+      "docker.io/hashicorp/consul"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Version 1.17 and later use the Business Source License, which bars competing hosted services",
+        "source": "https://github.com/hashicorp/consul/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "couchdb",
+    "name": "CouchDB",
+    "repo": "apache/couchdb",
+    "images": [
+      "docker.io/library/couchdb"
+    ]
+  },
+  {
+    "id": "dashy",
+    "name": "Dashy",
+    "repo": "Lissy93/dashy",
+    "images": [
+      "docker.io/lissy93/dashy"
+    ]
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "repo": "langgenius/dify",
+    "images": [
+      "docker.io/langgenius/dify-api"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses a modified Apache licence that limits multi-tenant services and changes to its logo",
+        "source": "https://github.com/langgenius/dify/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "directus",
+    "name": "Directus",
+    "repo": "directus/directus",
+    "images": [
+      "docker.io/directus/directus"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Monospace Sustainable Core License rather than a standard open source licence",
+        "source": "https://github.com/directus/directus/blob/main/license"
+      }
+    ]
+  },
+  {
+    "id": "distribution",
+    "name": "Docker Registry (Distribution)",
+    "repo": "distribution/distribution",
+    "images": [
+      "docker.io/library/registry"
+    ]
+  },
+  {
+    "id": "dozzle",
+    "name": "Dozzle",
+    "repo": "amir20/dozzle",
+    "images": [
+      "docker.io/amir20/dozzle"
+    ]
+  },
+  {
+    "id": "dragonfly",
+    "name": "Dragonfly",
+    "repo": "dragonflydb/dragonfly",
+    "images": [
+      "docker.dragonflydb.io/dragonflydb/dragonfly",
+      "ghcr.io/dragonflydb/dragonfly"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Dragonfly Source-Available License, which sets usage limits",
+        "source": "https://github.com/dragonflydb/dragonfly/blob/main/LICENSE.md"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Valkey",
+        "url": "https://github.com/valkey-io/valkey",
+        "note": "BSD-licensed fork of Redis",
+        "projectId": "valkey"
+      }
+    ]
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "repo": "elastic/elasticsearch",
+    "images": [
+      "docker.io/library/elasticsearch",
+      "docker.elastic.co/elasticsearch/elasticsearch"
+    ],
+    "notices": [
+      {
+        "kind": "license-note",
+        "summary": "Most code is available under AGPLv3, but some parts are Elastic License only",
+        "source": "https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "OpenSearch",
+        "url": "https://github.com/opensearch-project/OpenSearch",
+        "note": "Apache-licensed fork of Elasticsearch",
+        "projectId": "opensearch"
+      }
+    ]
+  },
+  {
+    "id": "envoy",
+    "name": "Envoy",
+    "repo": "envoyproxy/envoy",
+    "images": [
+      "docker.io/envoyproxy/envoy"
+    ]
+  },
+  {
+    "id": "external-dns",
+    "name": "ExternalDNS",
+    "repo": "kubernetes-sigs/external-dns",
+    "images": [
+      "registry.k8s.io/external-dns/external-dns"
+    ]
+  },
+  {
+    "id": "ferretdb",
+    "name": "FerretDB",
+    "repo": "FerretDB/FerretDB",
+    "images": [
+      "ghcr.io/ferretdb/ferretdb"
+    ]
+  },
+  {
+    "id": "filebrowser",
+    "name": "File Browser",
+    "repo": "filebrowser/filebrowser",
+    "images": [
+      "docker.io/filebrowser/filebrowser"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "The maintainer has ended all releases, including security fixes",
+        "source": "https://hacdias.com/2026/07/28/filebrowser/"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "FileBrowser Quantum",
+        "url": "https://github.com/gtsteffaniak/filebrowser",
+        "note": "actively developed fork"
+      }
+    ]
+  },
+  {
+    "id": "freshrss",
+    "name": "FreshRSS",
+    "repo": "FreshRSS/FreshRSS",
+    "images": [
+      "docker.io/freshrss/freshrss"
+    ]
+  },
+  {
+    "id": "frigate",
+    "name": "Frigate",
+    "repo": "blakeblackshear/frigate",
+    "images": [
+      "ghcr.io/blakeblackshear/frigate"
+    ]
+  },
+  {
+    "id": "garage",
+    "name": "Garage",
+    "repo": "deuxfleurs-org/garage",
+    "images": [
+      "docker.io/dxflrs/garage"
+    ]
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "repo": "TryGhost/Ghost",
+    "images": [
+      "docker.io/library/ghost"
+    ]
+  },
+  {
+    "id": "gitea",
+    "name": "Gitea",
+    "repo": "go-gitea/gitea",
+    "images": [
+      "docker.io/gitea/gitea"
+    ]
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "repo": "grafana/grafana",
+    "images": [
+      "docker.io/grafana/grafana"
+    ],
+    "charts": [
+      {
+        "name": "grafana",
+        "repository": "https://grafana.github.io/helm-charts",
+        "successor": "https://grafana-community.github.io/helm-charts"
+      }
+    ]
+  },
+  {
+    "id": "grafana-agent",
+    "name": "Grafana Agent",
+    "repo": "grafana/agent",
+    "images": [
+      "docker.io/grafana/agent"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "Reached end of life on 1 November 2025",
+        "source": "https://github.com/grafana/agent"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Grafana Alloy",
+        "url": "https://github.com/grafana/alloy",
+        "note": "the replacement Grafana recommends",
+        "projectId": "grafana-alloy"
+      }
+    ]
+  },
+  {
+    "id": "grafana-alloy",
+    "name": "Grafana Alloy",
+    "repo": "grafana/alloy",
+    "images": [
+      "docker.io/grafana/alloy"
+    ]
+  },
+  {
+    "id": "haproxy",
+    "name": "HAProxy",
+    "repo": "haproxy/haproxy",
+    "images": [
+      "docker.io/library/haproxy"
+    ]
+  },
+  {
+    "id": "harbor",
+    "name": "Harbor",
+    "repo": "goharbor/harbor",
+    "images": [
+      "docker.io/goharbor/harbor-core"
+    ]
+  },
+  {
+    "id": "heimdall",
+    "name": "Heimdall",
+    "repo": "linuxserver/Heimdall",
+    "images": [
+      "docker.io/linuxserver/heimdall",
+      "lscr.io/linuxserver/heimdall"
+    ]
+  },
+  {
+    "id": "home-assistant",
+    "name": "Home Assistant",
+    "repo": "home-assistant/core",
+    "images": [
+      "docker.io/homeassistant/home-assistant",
+      "ghcr.io/home-assistant/home-assistant"
+    ]
+  },
+  {
+    "id": "homepage",
+    "name": "Homepage",
+    "repo": "gethomepage/homepage",
+    "images": [
+      "ghcr.io/gethomepage/homepage"
+    ]
+  },
+  {
+    "id": "immich",
+    "name": "Immich",
+    "repo": "immich-app/immich",
+    "images": [
+      "ghcr.io/immich-app/immich-server",
+      "ghcr.io/immich-app/immich-machine-learning"
+    ]
+  },
+  {
+    "id": "influxdb",
+    "name": "InfluxDB",
+    "repo": "influxdata/influxdb",
+    "images": [
+      "docker.io/library/influxdb"
+    ]
+  },
+  {
+    "id": "ingress-nginx",
+    "name": "Ingress NGINX",
+    "repo": "kubernetes/ingress-nginx",
+    "images": [
+      "registry.k8s.io/ingress-nginx/controller"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "Retired by the Kubernetes project; no fixes after March 2026",
+        "source": "https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Gateway API",
+        "url": "https://gateway-api.sigs.k8s.io/guides/",
+        "note": "the replacement Kubernetes recommends; needs an implementation"
+      },
+      {
+        "name": "Envoy Gateway",
+        "url": "https://github.com/envoyproxy/gateway",
+        "note": "an implementation of Gateway API"
+      },
+      {
+        "name": "Traefik",
+        "url": "https://github.com/traefik/traefik",
+        "note": "supports both Ingress and Gateway API",
+        "projectId": "traefik"
+      }
+    ]
+  },
+  {
+    "id": "jaeger",
+    "name": "Jaeger",
+    "repo": "jaegertracing/jaeger",
+    "images": [
+      "docker.io/jaegertracing/all-in-one"
+    ]
+  },
+  {
+    "id": "jellyfin",
+    "name": "Jellyfin",
+    "repo": "jellyfin/jellyfin",
+    "images": [
+      "docker.io/jellyfin/jellyfin",
+      "ghcr.io/jellyfin/jellyfin"
+    ]
+  },
+  {
+    "id": "jenkins",
+    "name": "Jenkins",
+    "repo": "jenkinsci/jenkins",
+    "images": [
+      "docker.io/jenkins/jenkins"
+    ]
+  },
+  {
+    "id": "kafka",
+    "name": "Apache Kafka",
+    "repo": "apache/kafka",
+    "images": [
+      "docker.io/apache/kafka"
+    ]
+  },
+  {
+    "id": "kaniko",
+    "name": "Kaniko",
+    "repo": "GoogleContainerTools/kaniko",
+    "images": [
+      "gcr.io/kaniko-project/executor"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "The maintainers say it is no longer developed or maintained",
+        "source": "https://github.com/GoogleContainerTools/kaniko"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "osscontainertools/kaniko",
+        "url": "https://github.com/osscontainertools/kaniko",
+        "note": "actively developed fork"
+      },
+      {
+        "name": "BuildKit",
+        "url": "https://github.com/moby/buildkit",
+        "note": "the build engine behind Docker"
+      }
+    ]
+  },
+  {
+    "id": "keycloak",
+    "name": "Keycloak",
+    "repo": "keycloak/keycloak",
+    "images": [
+      "quay.io/keycloak/keycloak"
+    ]
+  },
+  {
+    "id": "kong",
+    "name": "Kong",
+    "repo": "Kong/kong",
+    "images": [
+      "docker.io/library/kong"
+    ]
+  },
+  {
+    "id": "kube-state-metrics",
+    "name": "kube-state-metrics",
+    "repo": "kubernetes/kube-state-metrics",
+    "images": [
+      "registry.k8s.io/kube-state-metrics/kube-state-metrics"
+    ]
+  },
+  {
+    "id": "kubernetes-dashboard",
+    "name": "Kubernetes Dashboard",
+    "repo": "kubernetes/dashboard",
+    "images": [
+      "docker.io/kubernetesui/dashboard"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "The maintainers say it is no longer maintained",
+        "source": "https://github.com/kubernetes/dashboard"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Headlamp",
+        "url": "https://github.com/kubernetes-sigs/headlamp",
+        "note": "the replacement the maintainers suggest"
+      }
+    ]
+  },
+  {
+    "id": "localai",
+    "name": "LocalAI",
+    "repo": "mudler/LocalAI",
+    "images": [
+      "docker.io/localai/localai"
+    ]
+  },
+  {
+    "id": "localstack",
+    "name": "LocalStack",
+    "repo": "localstack/localstack",
+    "images": [
+      "docker.io/localstack/localstack"
+    ],
+    "notices": [
+      {
+        "kind": "moved",
+        "summary": "The open source repository was closed; LocalStack continues as a single image with its own pricing plans",
+        "source": "https://github.com/localstack/localstack"
+      }
+    ]
+  },
+  {
+    "id": "loki",
+    "name": "Grafana Loki",
+    "repo": "grafana/loki",
+    "images": [
+      "docker.io/grafana/loki"
+    ],
+    "charts": [
+      {
+        "name": "loki-stack",
+        "repository": "https://grafana.github.io/helm-charts"
+      },
+      {
+        "name": "loki-distributed",
+        "repository": "https://grafana.github.io/helm-charts"
+      }
+    ]
+  },
+  {
+    "id": "longhorn",
+    "name": "Longhorn",
+    "repo": "longhorn/longhorn",
+    "images": [
+      "docker.io/longhornio/longhorn-manager"
+    ]
+  },
+  {
+    "id": "mailhog",
+    "name": "MailHog",
+    "repo": "mailhog/MailHog",
+    "images": [
+      "docker.io/mailhog/mailhog"
+    ],
+    "alternatives": [
+      {
+        "name": "Mailpit",
+        "url": "https://github.com/axllent/mailpit",
+        "note": "email testing tool with a similar purpose",
+        "projectId": "mailpit"
+      }
+    ]
+  },
+  {
+    "id": "mailpit",
+    "name": "Mailpit",
+    "repo": "axllent/mailpit",
+    "images": [
+      "docker.io/axllent/mailpit"
+    ]
+  },
+  {
+    "id": "mariadb",
+    "name": "MariaDB",
+    "repo": "MariaDB/server",
+    "images": [
+      "docker.io/library/mariadb"
+    ]
+  },
+  {
+    "id": "matomo",
+    "name": "Matomo",
+    "repo": "matomo-org/matomo",
+    "images": [
+      "docker.io/library/matomo"
+    ]
+  },
+  {
+    "id": "mattermost",
+    "name": "Mattermost",
+    "repo": "mattermost/mattermost",
+    "images": [
+      "docker.io/mattermost/mattermost-team-edition"
+    ]
+  },
+  {
+    "id": "meilisearch",
+    "name": "Meilisearch",
+    "repo": "meilisearch/meilisearch",
+    "images": [
+      "docker.io/getmeili/meilisearch"
+    ]
+  },
+  {
+    "id": "memcached",
+    "name": "Memcached",
+    "repo": "memcached/memcached",
+    "images": [
+      "docker.io/library/memcached"
+    ]
+  },
+  {
+    "id": "metabase",
+    "name": "Metabase",
+    "repo": "metabase/metabase",
+    "images": [
+      "docker.io/metabase/metabase"
+    ]
+  },
+  {
+    "id": "metrics-server",
+    "name": "Kubernetes Metrics Server",
+    "repo": "kubernetes-sigs/metrics-server",
+    "images": [
+      "registry.k8s.io/metrics-server/metrics-server"
+    ]
+  },
+  {
+    "id": "milvus",
+    "name": "Milvus",
+    "repo": "milvus-io/milvus",
+    "images": [
+      "docker.io/milvusdb/milvus"
+    ]
+  },
+  {
+    "id": "miniflux",
+    "name": "Miniflux",
+    "repo": "miniflux/v2",
+    "images": [
+      "docker.io/miniflux/miniflux"
+    ]
+  },
+  {
     "id": "minio",
     "name": "MinIO",
     "repo": "minio/minio",
@@ -18,18 +756,619 @@
       {
         "name": "Garage",
         "url": "https://github.com/deuxfleurs-org/garage",
-        "note": "S3-compatible storage for small, distributed setups"
+        "note": "S3-compatible storage for small, distributed setups",
+        "projectId": "garage"
       },
       {
         "name": "SeaweedFS",
         "url": "https://github.com/seaweedfs/seaweedfs",
-        "note": "S3-compatible storage suited to many small files"
+        "note": "S3-compatible storage suited to many small files",
+        "projectId": "seaweedfs"
       },
       {
         "name": "RustFS",
         "url": "https://github.com/rustfs/rustfs",
-        "note": "close to MinIO in behaviour, but much younger"
+        "note": "close to MinIO in behaviour, but much younger",
+        "projectId": "rustfs"
       }
+    ]
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "repo": "mongodb/mongo",
+    "images": [
+      "docker.io/library/mongo",
+      "docker.io/mongodb/mongodb-community-server"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Server Side Public License, which adds conditions to offering it as a service",
+        "source": "https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "FerretDB",
+        "url": "https://github.com/FerretDB/FerretDB",
+        "note": "speaks the MongoDB protocol on top of PostgreSQL; check feature support",
+        "projectId": "ferretdb"
+      }
+    ]
+  },
+  {
+    "id": "mosquitto",
+    "name": "Eclipse Mosquitto",
+    "repo": "eclipse-mosquitto/mosquitto",
+    "images": [
+      "docker.io/library/eclipse-mosquitto"
+    ]
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "repo": "mysql/mysql-server",
+    "images": [
+      "docker.io/library/mysql"
+    ]
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "repo": "n8n-io/n8n",
+    "images": [
+      "docker.io/n8nio/n8n",
+      "docker.n8n.io/n8nio/n8n"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Sustainable Use License, which limits commercial use",
+        "source": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+      }
+    ]
+  },
+  {
+    "id": "nats",
+    "name": "NATS",
+    "repo": "nats-io/nats-server",
+    "images": [
+      "docker.io/library/nats"
+    ]
+  },
+  {
+    "id": "navidrome",
+    "name": "Navidrome",
+    "repo": "navidrome/navidrome",
+    "images": [
+      "docker.io/deluan/navidrome"
+    ]
+  },
+  {
+    "id": "neo4j",
+    "name": "Neo4j",
+    "repo": "neo4j/neo4j",
+    "images": [
+      "docker.io/library/neo4j"
+    ]
+  },
+  {
+    "id": "netdata",
+    "name": "Netdata",
+    "repo": "netdata/netdata",
+    "images": [
+      "docker.io/netdata/netdata"
+    ]
+  },
+  {
+    "id": "nextcloud",
+    "name": "Nextcloud",
+    "repo": "nextcloud/server",
+    "images": [
+      "docker.io/library/nextcloud"
+    ]
+  },
+  {
+    "id": "nexus",
+    "name": "Nexus Repository",
+    "repo": "sonatype/nexus-public",
+    "images": [
+      "docker.io/sonatype/nexus3"
+    ]
+  },
+  {
+    "id": "nginx",
+    "name": "NGINX",
+    "repo": "nginx/nginx",
+    "images": [
+      "docker.io/library/nginx"
+    ]
+  },
+  {
+    "id": "nginx-proxy-manager",
+    "name": "Nginx Proxy Manager",
+    "repo": "NginxProxyManager/nginx-proxy-manager",
+    "images": [
+      "docker.io/jc21/nginx-proxy-manager"
+    ]
+  },
+  {
+    "id": "nocodb",
+    "name": "NocoDB",
+    "repo": "nocodb/nocodb",
+    "images": [
+      "docker.io/nocodb/nocodb"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Sustainable Use License, which limits commercial use",
+        "source": "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Baserow",
+        "url": "https://github.com/baserow/baserow",
+        "note": "similar product with an open source core and paid premium parts",
+        "projectId": "baserow"
+      }
+    ]
+  },
+  {
+    "id": "node-exporter",
+    "name": "Prometheus Node Exporter",
+    "repo": "prometheus/node_exporter",
+    "images": [
+      "docker.io/prom/node-exporter",
+      "quay.io/prometheus/node-exporter"
+    ]
+  },
+  {
+    "id": "node-red",
+    "name": "Node-RED",
+    "repo": "node-red/node-red",
+    "images": [
+      "docker.io/nodered/node-red"
+    ]
+  },
+  {
+    "id": "nomad",
+    "name": "Nomad",
+    "repo": "hashicorp/nomad",
+    "images": [
+      "docker.io/hashicorp/nomad"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Version 1.7 and later use the Business Source License, which bars competing hosted services",
+        "source": "https://github.com/hashicorp/nomad/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "repo": "ollama/ollama",
+    "images": [
+      "docker.io/ollama/ollama"
+    ]
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "repo": "open-webui/open-webui",
+    "images": [
+      "ghcr.io/open-webui/open-webui"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Its licence forbids removing the Open WebUI branding, with an exception for up to 50 users",
+        "source": "https://github.com/open-webui/open-webui/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "openbao",
+    "name": "OpenBao",
+    "repo": "openbao/openbao",
+    "images": [
+      "docker.io/openbao/openbao",
+      "ghcr.io/openbao/openbao",
+      "quay.io/openbao/openbao"
+    ]
+  },
+  {
+    "id": "opensearch",
+    "name": "OpenSearch",
+    "repo": "opensearch-project/OpenSearch",
+    "images": [
+      "docker.io/opensearchproject/opensearch"
+    ]
+  },
+  {
+    "id": "outline",
+    "name": "Outline",
+    "repo": "outline/outline",
+    "images": [
+      "docker.io/outlinewiki/outline"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Uses the Business Source License, which bars offering it as a document service",
+        "source": "https://github.com/outline/outline/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "overseerr",
+    "name": "Overseerr",
+    "repo": "sct/overseerr",
+    "images": [
+      "docker.io/sctx/overseerr"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "Superseded by Seerr, which merges Overseerr and Jellyseerr",
+        "source": "https://github.com/sct/overseerr"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Seerr",
+        "url": "https://github.com/seerr-team/seerr",
+        "note": "the official successor"
+      }
+    ]
+  },
+  {
+    "id": "paperless-ngx",
+    "name": "Paperless-ngx",
+    "repo": "paperless-ngx/paperless-ngx",
+    "images": [
+      "docker.io/paperlessngx/paperless-ngx",
+      "ghcr.io/paperless-ngx/paperless-ngx"
+    ]
+  },
+  {
+    "id": "pgadmin",
+    "name": "pgAdmin",
+    "repo": "pgadmin-org/pgadmin4",
+    "images": [
+      "docker.io/dpage/pgadmin4"
+    ]
+  },
+  {
+    "id": "photoprism",
+    "name": "PhotoPrism",
+    "repo": "photoprism/photoprism",
+    "images": [
+      "docker.io/photoprism/photoprism"
+    ]
+  },
+  {
+    "id": "phpmyadmin",
+    "name": "phpMyAdmin",
+    "repo": "phpmyadmin/phpmyadmin",
+    "images": [
+      "docker.io/library/phpmyadmin"
+    ]
+  },
+  {
+    "id": "pi-hole",
+    "name": "Pi-hole",
+    "repo": "pi-hole/pi-hole",
+    "images": [
+      "docker.io/pihole/pihole"
+    ]
+  },
+  {
+    "id": "plausible",
+    "name": "Plausible",
+    "repo": "plausible/analytics",
+    "images": [
+      "ghcr.io/plausible/community-edition"
+    ]
+  },
+  {
+    "id": "portainer",
+    "name": "Portainer",
+    "repo": "portainer/portainer",
+    "images": [
+      "docker.io/portainer/portainer-ce"
+    ]
+  },
+  {
+    "id": "postgres",
+    "name": "PostgreSQL",
+    "repo": "postgres/postgres",
+    "images": [
+      "docker.io/library/postgres"
+    ]
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "repo": "prometheus/prometheus",
+    "images": [
+      "docker.io/prom/prometheus",
+      "quay.io/prometheus/prometheus"
+    ]
+  },
+  {
+    "id": "promtail",
+    "name": "Promtail",
+    "repo": "grafana/loki",
+    "images": [
+      "docker.io/grafana/promtail"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "Reached end of life on 2 March 2026",
+        "source": "https://grafana.com/docs/loki/latest/send-data/promtail/"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Grafana Alloy",
+        "url": "https://github.com/grafana/alloy",
+        "note": "the replacement Grafana recommends",
+        "projectId": "grafana-alloy"
+      }
+    ],
+    "charts": [
+      {
+        "name": "promtail",
+        "repository": "https://grafana.github.io/helm-charts"
+      }
+    ]
+  },
+  {
+    "id": "qdrant",
+    "name": "Qdrant",
+    "repo": "qdrant/qdrant",
+    "images": [
+      "docker.io/qdrant/qdrant"
+    ]
+  },
+  {
+    "id": "rabbitmq",
+    "name": "RabbitMQ",
+    "repo": "rabbitmq/rabbitmq-server",
+    "images": [
+      "docker.io/library/rabbitmq"
+    ]
+  },
+  {
+    "id": "readarr",
+    "name": "Readarr",
+    "repo": "Readarr/Readarr",
+    "images": [
+      "lscr.io/linuxserver/readarr"
+    ],
+    "notices": [
+      {
+        "kind": "discontinued",
+        "summary": "The maintainers have retired the project",
+        "source": "https://github.com/Readarr/Readarr"
+      }
+    ]
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "repo": "redis/redis",
+    "images": [
+      "docker.io/library/redis"
+    ],
+    "notices": [
+      {
+        "kind": "license-note",
+        "summary": "Redis 8 and later let you choose AGPLv3 or two source-available licences",
+        "source": "https://github.com/redis/redis/blob/unstable/LICENSE.txt"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Valkey",
+        "url": "https://github.com/valkey-io/valkey",
+        "note": "BSD-licensed fork of Redis",
+        "projectId": "valkey"
+      }
+    ]
+  },
+  {
+    "id": "rocketchat",
+    "name": "Rocket.Chat",
+    "repo": "RocketChat/Rocket.Chat",
+    "images": [
+      "registry.rocket.chat/rocketchat/rocket.chat"
+    ]
+  },
+  {
+    "id": "rustfs",
+    "name": "RustFS",
+    "repo": "rustfs/rustfs",
+    "images": [
+      "docker.io/rustfs/rustfs"
+    ]
+  },
+  {
+    "id": "seaweedfs",
+    "name": "SeaweedFS",
+    "repo": "seaweedfs/seaweedfs",
+    "images": [
+      "docker.io/chrislusf/seaweedfs"
+    ]
+  },
+  {
+    "id": "sonarqube",
+    "name": "SonarQube",
+    "repo": "SonarSource/sonarqube",
+    "images": [
+      "docker.io/library/sonarqube"
+    ]
+  },
+  {
+    "id": "stirling-pdf",
+    "name": "Stirling PDF",
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "images": [
+      "docker.io/stirlingtools/stirling-pdf"
+    ],
+    "notices": [
+      {
+        "kind": "license-note",
+        "summary": "Mostly MIT, but some folders have their own licences",
+        "source": "https://github.com/Stirling-Tools/Stirling-PDF/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "superset",
+    "name": "Apache Superset",
+    "repo": "apache/superset",
+    "images": [
+      "docker.io/apache/superset"
+    ]
+  },
+  {
+    "id": "synapse",
+    "name": "Synapse",
+    "repo": "element-hq/synapse",
+    "images": [
+      "docker.io/matrixdotorg/synapse",
+      "ghcr.io/element-hq/synapse"
+    ]
+  },
+  {
+    "id": "syncthing",
+    "name": "Syncthing",
+    "repo": "syncthing/syncthing",
+    "images": [
+      "docker.io/syncthing/syncthing"
+    ]
+  },
+  {
+    "id": "tempo",
+    "name": "Grafana Tempo",
+    "repo": "grafana/tempo",
+    "images": [
+      "docker.io/grafana/tempo"
+    ],
+    "charts": [
+      {
+        "name": "tempo",
+        "repository": "https://grafana.github.io/helm-charts",
+        "successor": "https://grafana-community.github.io/helm-charts"
+      },
+      {
+        "name": "tempo-distributed",
+        "repository": "https://grafana.github.io/helm-charts",
+        "successor": "https://grafana-community.github.io/helm-charts"
+      }
+    ]
+  },
+  {
+    "id": "timescaledb",
+    "name": "TimescaleDB",
+    "repo": "timescale/timescaledb",
+    "images": [
+      "docker.io/timescale/timescaledb"
+    ],
+    "notices": [
+      {
+        "kind": "license-note",
+        "summary": "The core is Apache-licensed; features in the \"tsl\" folder use the Timescale License",
+        "source": "https://github.com/timescale/timescaledb/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "traefik",
+    "name": "Traefik",
+    "repo": "traefik/traefik",
+    "images": [
+      "docker.io/library/traefik"
+    ]
+  },
+  {
+    "id": "typesense",
+    "name": "Typesense",
+    "repo": "typesense/typesense",
+    "images": [
+      "docker.io/typesense/typesense"
+    ]
+  },
+  {
+    "id": "umami",
+    "name": "Umami",
+    "repo": "umami-software/umami",
+    "images": [
+      "ghcr.io/umami-software/umami"
+    ]
+  },
+  {
+    "id": "uptime-kuma",
+    "name": "Uptime Kuma",
+    "repo": "louislam/uptime-kuma",
+    "images": [
+      "docker.io/louislam/uptime-kuma"
+    ]
+  },
+  {
+    "id": "valkey",
+    "name": "Valkey",
+    "repo": "valkey-io/valkey",
+    "images": [
+      "docker.io/valkey/valkey"
+    ]
+  },
+  {
+    "id": "vault",
+    "name": "HashiCorp Vault",
+    "repo": "hashicorp/vault",
+    "images": [
+      "docker.io/hashicorp/vault",
+      "docker.io/library/vault"
+    ],
+    "notices": [
+      {
+        "kind": "restrictive-license",
+        "summary": "Version 1.15 and later use the Business Source License, which bars competing hosted services",
+        "source": "https://github.com/hashicorp/vault/blob/main/LICENSE"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "OpenBao",
+        "url": "https://github.com/openbao/openbao",
+        "note": "open source fork of Vault under MPL-2.0",
+        "projectId": "openbao"
+      }
+    ]
+  },
+  {
+    "id": "vaultwarden",
+    "name": "Vaultwarden",
+    "repo": "dani-garcia/vaultwarden",
+    "images": [
+      "docker.io/vaultwarden/server",
+      "ghcr.io/dani-garcia/vaultwarden"
+    ]
+  },
+  {
+    "id": "velero",
+    "name": "Velero",
+    "repo": "vmware-tanzu/velero",
+    "images": [
+      "docker.io/velero/velero"
     ]
   },
   {
@@ -61,399 +1400,61 @@
     ]
   },
   {
-    "id": "filebrowser",
-    "name": "File Browser",
-    "repo": "filebrowser/filebrowser",
+    "id": "weaviate",
+    "name": "Weaviate",
+    "repo": "weaviate/weaviate",
     "images": [
-      "docker.io/filebrowser/filebrowser"
-    ],
-    "notices": [
-      {
-        "kind": "discontinued",
-        "summary": "The maintainer has ended all releases, including security fixes",
-        "source": "https://hacdias.com/2026/07/28/filebrowser/"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "FileBrowser Quantum",
-        "url": "https://github.com/gtsteffaniak/filebrowser",
-        "note": "actively developed fork"
-      }
+      "docker.io/semitechnologies/weaviate"
     ]
   },
   {
-    "id": "ingress-nginx",
-    "name": "Ingress NGINX",
-    "repo": "kubernetes/ingress-nginx",
+    "id": "wikijs",
+    "name": "Wiki.js",
+    "repo": "requarks/wiki",
     "images": [
-      "registry.k8s.io/ingress-nginx/controller"
-    ],
-    "notices": [
-      {
-        "kind": "discontinued",
-        "summary": "Retired by the Kubernetes project; no fixes after March 2026",
-        "source": "https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "Gateway API",
-        "url": "https://gateway-api.sigs.k8s.io/guides/",
-        "note": "the replacement Kubernetes recommends; needs an implementation"
-      },
-      {
-        "name": "Envoy Gateway",
-        "url": "https://github.com/envoyproxy/gateway",
-        "note": "an implementation of Gateway API"
-      },
-      {
-        "name": "Traefik",
-        "url": "https://github.com/traefik/traefik",
-        "note": "supports both Ingress and Gateway API"
-      }
+      "docker.io/requarks/wiki",
+      "ghcr.io/requarks/wiki"
     ]
   },
   {
-    "id": "nocodb",
-    "name": "NocoDB",
-    "repo": "nocodb/nocodb",
+    "id": "woodpecker",
+    "name": "Woodpecker",
+    "repo": "woodpecker-ci/woodpecker",
     "images": [
-      "docker.io/nocodb/nocodb"
-    ],
-    "notices": [
-      {
-        "kind": "restrictive-license",
-        "summary": "Uses the Sustainable Use License, which limits commercial use",
-        "source": "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "Baserow",
-        "url": "https://github.com/baserow/baserow",
-        "note": "similar product with an open source core and paid premium parts"
-      }
+      "docker.io/woodpeckerci/woodpecker-server"
     ]
   },
   {
-    "id": "vault",
-    "name": "HashiCorp Vault",
-    "repo": "hashicorp/vault",
+    "id": "wordpress",
+    "name": "WordPress",
+    "repo": "WordPress/WordPress",
     "images": [
-      "docker.io/hashicorp/vault",
-      "docker.io/library/vault"
-    ],
-    "notices": [
-      {
-        "kind": "restrictive-license",
-        "summary": "Version 1.15 and later use the Business Source License, which bars competing hosted services",
-        "source": "https://github.com/hashicorp/vault/blob/main/LICENSE"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "OpenBao",
-        "url": "https://github.com/openbao/openbao",
-        "note": "open source fork of Vault under MPL-2.0"
-      }
+      "docker.io/library/wordpress"
     ]
   },
   {
-    "id": "mongodb",
-    "name": "MongoDB",
-    "repo": "mongodb/mongo",
+    "id": "zabbix",
+    "name": "Zabbix",
+    "repo": "zabbix/zabbix",
     "images": [
-      "docker.io/library/mongo",
-      "docker.io/mongodb/mongodb-community-server"
-    ],
-    "notices": [
-      {
-        "kind": "restrictive-license",
-        "summary": "Uses the Server Side Public License, which adds conditions to offering it as a service",
-        "source": "https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "FerretDB",
-        "url": "https://github.com/FerretDB/FerretDB",
-        "note": "speaks the MongoDB protocol on top of PostgreSQL; check feature support"
-      }
+      "docker.io/zabbix/zabbix-server-pgsql"
     ]
   },
   {
-    "id": "n8n",
-    "name": "n8n",
-    "repo": "n8n-io/n8n",
+    "id": "zigbee2mqtt",
+    "name": "Zigbee2MQTT",
+    "repo": "Koenkk/zigbee2mqtt",
     "images": [
-      "docker.io/n8nio/n8n",
-      "docker.n8n.io/n8nio/n8n"
-    ],
-    "notices": [
-      {
-        "kind": "restrictive-license",
-        "summary": "Uses the Sustainable Use License, which limits commercial use",
-        "source": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
-      }
+      "docker.io/koenkk/zigbee2mqtt",
+      "ghcr.io/koenkk/zigbee2mqtt"
     ]
   },
   {
-    "id": "directus",
-    "name": "Directus",
-    "repo": "directus/directus",
+    "id": "zitadel",
+    "name": "ZITADEL",
+    "repo": "zitadel/zitadel",
     "images": [
-      "docker.io/directus/directus"
-    ],
-    "notices": [
-      {
-        "kind": "restrictive-license",
-        "summary": "Uses the Monospace Sustainable Core License rather than a standard open source licence",
-        "source": "https://github.com/directus/directus/blob/main/license"
-      }
-    ]
-  },
-  {
-    "id": "redis",
-    "name": "Redis",
-    "repo": "redis/redis",
-    "images": [
-      "docker.io/library/redis"
-    ],
-    "notices": [
-      {
-        "kind": "license-note",
-        "summary": "Redis 8 and later let you choose AGPLv3 or two source-available licences",
-        "source": "https://github.com/redis/redis/blob/unstable/LICENSE.txt"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "Valkey",
-        "url": "https://github.com/valkey-io/valkey",
-        "note": "BSD-licensed fork of Redis"
-      }
-    ]
-  },
-  {
-    "id": "elasticsearch",
-    "name": "Elasticsearch",
-    "repo": "elastic/elasticsearch",
-    "images": [
-      "docker.io/library/elasticsearch",
-      "docker.elastic.co/elasticsearch/elasticsearch"
-    ],
-    "notices": [
-      {
-        "kind": "license-note",
-        "summary": "Most code is available under AGPLv3, but some parts are Elastic License only",
-        "source": "https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt"
-      }
-    ],
-    "alternatives": [
-      {
-        "name": "OpenSearch",
-        "url": "https://github.com/opensearch-project/OpenSearch",
-        "note": "Apache-licensed fork of Elasticsearch"
-      }
-    ]
-  },
-  {
-    "id": "postgres",
-    "name": "PostgreSQL",
-    "repo": "postgres/postgres",
-    "images": [
-      "docker.io/library/postgres"
-    ]
-  },
-  {
-    "id": "valkey",
-    "name": "Valkey",
-    "repo": "valkey-io/valkey",
-    "images": [
-      "docker.io/valkey/valkey"
-    ]
-  },
-  {
-    "id": "mariadb",
-    "name": "MariaDB",
-    "repo": "MariaDB/server",
-    "images": [
-      "docker.io/library/mariadb"
-    ]
-  },
-  {
-    "id": "memcached",
-    "name": "Memcached",
-    "repo": "memcached/memcached",
-    "images": [
-      "docker.io/library/memcached"
-    ]
-  },
-  {
-    "id": "rabbitmq",
-    "name": "RabbitMQ",
-    "repo": "rabbitmq/rabbitmq-server",
-    "images": [
-      "docker.io/library/rabbitmq"
-    ]
-  },
-  {
-    "id": "opensearch",
-    "name": "OpenSearch",
-    "repo": "opensearch-project/OpenSearch",
-    "images": [
-      "docker.io/opensearchproject/opensearch"
-    ]
-  },
-  {
-    "id": "nginx",
-    "name": "NGINX",
-    "repo": "nginx/nginx",
-    "images": [
-      "docker.io/library/nginx"
-    ]
-  },
-  {
-    "id": "traefik",
-    "name": "Traefik",
-    "repo": "traefik/traefik",
-    "images": [
-      "docker.io/library/traefik"
-    ]
-  },
-  {
-    "id": "openbao",
-    "name": "OpenBao",
-    "repo": "openbao/openbao",
-    "images": [
-      "docker.io/openbao/openbao",
-      "ghcr.io/openbao/openbao",
-      "quay.io/openbao/openbao"
-    ]
-  },
-  {
-    "id": "garage",
-    "name": "Garage",
-    "repo": "deuxfleurs-org/garage",
-    "images": [
-      "docker.io/dxflrs/garage"
-    ]
-  },
-  {
-    "id": "seaweedfs",
-    "name": "SeaweedFS",
-    "repo": "seaweedfs/seaweedfs",
-    "images": [
-      "docker.io/chrislusf/seaweedfs"
-    ]
-  },
-  {
-    "id": "rustfs",
-    "name": "RustFS",
-    "repo": "rustfs/rustfs",
-    "images": [
-      "docker.io/rustfs/rustfs"
-    ]
-  },
-  {
-    "id": "grafana",
-    "name": "Grafana",
-    "repo": "grafana/grafana",
-    "images": [
-      "docker.io/grafana/grafana"
-    ]
-  },
-  {
-    "id": "prometheus",
-    "name": "Prometheus",
-    "repo": "prometheus/prometheus",
-    "images": [
-      "docker.io/prom/prometheus",
-      "quay.io/prometheus/prometheus"
-    ]
-  },
-  {
-    "id": "portainer",
-    "name": "Portainer",
-    "repo": "portainer/portainer",
-    "images": [
-      "docker.io/portainer/portainer-ce"
-    ]
-  },
-  {
-    "id": "uptime-kuma",
-    "name": "Uptime Kuma",
-    "repo": "louislam/uptime-kuma",
-    "images": [
-      "docker.io/louislam/uptime-kuma"
-    ]
-  },
-  {
-    "id": "vaultwarden",
-    "name": "Vaultwarden",
-    "repo": "dani-garcia/vaultwarden",
-    "images": [
-      "docker.io/vaultwarden/server",
-      "ghcr.io/dani-garcia/vaultwarden"
-    ]
-  },
-  {
-    "id": "immich",
-    "name": "Immich",
-    "repo": "immich-app/immich",
-    "images": [
-      "ghcr.io/immich-app/immich-server",
-      "ghcr.io/immich-app/immich-machine-learning"
-    ]
-  },
-  {
-    "id": "jellyfin",
-    "name": "Jellyfin",
-    "repo": "jellyfin/jellyfin",
-    "images": [
-      "docker.io/jellyfin/jellyfin",
-      "ghcr.io/jellyfin/jellyfin"
-    ]
-  },
-  {
-    "id": "gitea",
-    "name": "Gitea",
-    "repo": "go-gitea/gitea",
-    "images": [
-      "docker.io/gitea/gitea"
-    ]
-  },
-  {
-    "id": "nextcloud",
-    "name": "Nextcloud",
-    "repo": "nextcloud/server",
-    "images": [
-      "docker.io/library/nextcloud"
-    ]
-  },
-  {
-    "id": "homepage",
-    "name": "Homepage",
-    "repo": "gethomepage/homepage",
-    "images": [
-      "ghcr.io/gethomepage/homepage"
-    ]
-  },
-  {
-    "id": "baserow",
-    "name": "Baserow",
-    "repo": "baserow/baserow",
-    "images": [
-      "docker.io/baserow/baserow"
-    ]
-  },
-  {
-    "id": "pi-hole",
-    "name": "Pi-hole",
-    "repo": "pi-hole/pi-hole",
-    "images": [
-      "docker.io/pihole/pihole"
+      "ghcr.io/zitadel/zitadel"
     ]
   }
 ]

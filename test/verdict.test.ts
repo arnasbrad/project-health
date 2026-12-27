@@ -14,6 +14,7 @@ const active: ProjectSignals = {
   recentCommits: { sampled: 90, byTopAuthor: 30 },
   license: 'MIT',
   stars: 10,
+  charts: {},
 };
 const withNotice = (kind: Notice['kind']): Project => ({
   ...project,
@@ -30,6 +31,30 @@ test('archived projects are dead', () => {
 
 test('a quiet project is a caution, never dead', () => {
   assert.equal(assess(project, { ...active, lastCommitAt: '2025-01-01T00:00:00Z' }, NOW).level, 'caution');
+});
+
+test('a project with almost no commits is a caution', () => {
+  const verdict = assess(project, { ...active, commitsLastYear: 1 }, NOW);
+  assert.equal(verdict.level, 'caution');
+  assert.match(verdict.findings[0]?.message ?? '', /Only 1 commit in/);
+});
+
+test('an archived repository is not the end when work moved elsewhere', () => {
+  const signals = { ...active, archivedAt: '2026-03-23T00:00:00Z' };
+  assert.equal(assess(withNotice('moved'), signals, NOW).level, 'caution');
+});
+
+test('only versions from the deprecated chart are flagged', () => {
+  const charted: Project = {
+    ...project,
+    charts: [{ name: 'demo', repository: 'https://old.example', successor: 'https://new.example' }],
+  };
+  const signals = { ...active, charts: { demo: { latestVersion: '10.5.15', deprecated: true } } };
+  const levelFor = (name: string, version: string) => assess(charted, signals, NOW, [{ name, version }]).level;
+  assert.equal(levelFor('demo', '10.5.15'), 'caution');
+  assert.equal(levelFor('demo', '9.12.0'), 'caution');
+  assert.equal(levelFor('demo', '15.7.0'), 'healthy');
+  assert.equal(levelFor('other', '1.0.0'), 'healthy');
 });
 
 test('a dominant author is noted without lowering the verdict', () => {

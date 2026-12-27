@@ -1,4 +1,4 @@
-import type { ProjectSignals } from './types.ts';
+import type { RepositorySignals } from './types.ts';
 
 const ENDPOINT = 'https://api.github.com/graphql';
 const TIMEOUT_MS = 20_000;
@@ -36,7 +36,7 @@ export interface RepositoryResponse {
   } | null;
 }
 
-export async function fetchSignals(repo: string, token: string, now: Date): Promise<ProjectSignals> {
+export async function fetchRepository(repo: string, token: string, now: Date): Promise<RepositorySignals> {
   const [owner, name] = repo.split('/');
   const since = new Date(now.getTime() - YEAR_MS).toISOString();
   const response = await fetch(ENDPOINT, {
@@ -53,10 +53,10 @@ export async function fetchSignals(repo: string, token: string, now: Date): Prom
   };
   if (body.errors?.[0]) throw new Error(body.errors[0].message);
   if (!body.data?.repository) throw new Error('Repository not found');
-  return toSignals(body.data.repository);
+  return toRepositorySignals(body.data.repository);
 }
 
-export function toSignals(repository: RepositoryResponse): ProjectSignals {
+export function toRepositorySignals(repository: RepositoryResponse): RepositorySignals {
   const head = repository.defaultBranchRef?.target;
   if (!head) throw new Error('Repository has no commits');
 

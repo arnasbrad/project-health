@@ -1,5 +1,7 @@
 import type { Notice, Project } from '../catalog/catalog.ts';
+import type { ChartUse } from '../manifests/types.ts';
 import type { ProjectSignals } from '../signals/types.ts';
+import { judgeCharts } from './charts.ts';
 
 export type Level = 'dead' | 'caution' | 'healthy' | 'unknown';
 
@@ -17,32 +19,46 @@ export interface Verdict {
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const QUIET_AFTER_DAYS = 365;
+/** Fewer commits than this in a year means development has all but stopped. */
+const MIN_YEARLY_COMMITS = 5;
 const DOMINANT_AUTHOR_SHARE = 0.8;
 /** Below this many commits, authorship shares say very little. */
 const MIN_COMMIT_SAMPLE = 20;
 
 const NOTICE_EFFECT: Record<Notice['kind'], Finding['effect']> = {
   discontinued: 'dead',
+  moved: 'caution',
   'restrictive-license': 'caution',
   'license-note': 'note',
 };
 
-/** Judges a project from curated notices and observed signals, always citing evidence. */
-export function assess(project: Project, signals: ProjectSignals | undefined, now: Date): Verdict {
+/**
+ * Judges a project from curated notices and observed signals, always citing evidence.
+ * `chartsUsed` adds findings about the Helm charts someone deployed it with.
+ */
+export function assess(
+  project: Project,
+  signals: ProjectSignals | undefined,
+  now: Date,
+  chartsUsed: readonly ChartUse[] = [],
+): Verdict {
   const findings: Finding[] = (project.notices ?? []).map(({ kind, summary, source }) => ({
     effect: NOTICE_EFFECT[kind],
     message: summary,
     source,
   }));
-  if (signals) findings.push(...judgeSignals(project, signals, now));
+  if (signals) {
+    findings.push(...judgeRepository(project, signals, now), ...judgeCharts(project, signals, chartsUsed));
+  }
 
   return { level: levelOf(findings, signals !== undefined), findings };
 }
 
-function judgeSignals(project: Project, signals: ProjectSignals, now: Date): Finding[] {
+function judgeRepository(project: Project, signals: ProjectSignals, now: Date): Finding[] {
   const repoUrl = `https://github.com/${project.repo}`;
   if (signals.archivedAt) {
-    return [{ effect: 'dead', message: `Repository archived on ${day(signals.archivedAt)}`, source: repoUrl }];
+    const effect = project.notices?.some(({ kind }) => kind === 'moved') ? 'note' : 'dead';
+    return [{ effect, message: `Repository archived on ${day(signals.archivedAt)}`, source: repoUrl }];
   }
 
   const findings: Finding[] = [];
@@ -51,6 +67,9 @@ function judgeSignals(project: Project, signals: ProjectSignals, now: Date): Fin
     // Silence alone can't tell an abandoned project from a finished one.
     const message = `No commits since ${day(signals.lastCommitAt)}; it may be abandoned or simply finished`;
     findings.push({ effect: 'caution', message, source: `${repoUrl}/commits` });
+  } else if (signals.commitsLastYear < MIN_YEARLY_COMMITS) {
+    const count = signals.commitsLastYear === 1 ? '1 commit' : `${signals.commitsLastYear} commits`;
+    findings.push({ effect: 'caution', message: `Only ${count} in the past year`, source: `${repoUrl}/commits` });
   }
 
   const { sampled, byTopAuthor } = signals.recentCommits;

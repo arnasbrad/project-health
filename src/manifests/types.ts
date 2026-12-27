@@ -3,6 +3,13 @@ export interface ImageUse {
   /** Where it was found, e.g. "storage" or "Deployment/web". */
   usedBy: string;
   image: string;
+  /** The Helm chart that produced it, when the manifest says so. */
+  chart?: ChartUse;
+}
+
+export interface ChartUse {
+  name: string;
+  version: string;
 }
 
 /** Turns one parsed YAML document into the images it deploys. */

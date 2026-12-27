@@ -1,4 +1,4 @@
-import { isRecord, type ImageUse, type ManifestReader } from './types.ts';
+import { isRecord, type ChartUse, type ImageUse, type ManifestReader } from './types.ts';
 
 const CONTAINER_LISTS = new Set(['containers', 'initContainers', 'ephemeralContainers']);
 
@@ -18,7 +18,15 @@ function readResource(resource: Record<string, unknown>): ImageUse[] {
   }
   const metadata = isRecord(resource.metadata) ? resource.metadata : {};
   const usedBy = `${resource.kind}/${metadata.name ?? 'unnamed'}`;
-  return findImages(resource).map((image) => ({ usedBy, image }));
+  const chart = readChartLabel(metadata);
+  return findImages(resource).map((image) => ({ usedBy, image, ...(chart && { chart }) }));
+}
+
+/** Helm's conventional label holds name and version together, e.g. "ingress-nginx-4.15.1". */
+function readChartLabel(metadata: Record<string, unknown>): ChartUse | undefined {
+  const label = isRecord(metadata.labels) ? metadata.labels['helm.sh/chart'] : undefined;
+  const [, name, version] = /^(.+?)-v?(\d+\.\d+\.\d+.*)$/.exec(String(label)) ?? [];
+  return name && version ? { name, version } : undefined;
 }
 
 function findImages(node: unknown): string[] {

@@ -1,6 +1,110 @@
 {
-  "collectedAt": "2026-12-27T14:38:04.178Z",
+  "collectedAt": "2026-12-27T14:45:55.144Z",
   "signals": {
+    "adguard-home": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T10:48:50Z",
+      "lastReleaseAt": "2026-12-21T16:57:09Z",
+      "commitsLastYear": 308,
+      "recentCommits": {
+        "sampled": 97,
+        "byTopAuthor": 28
+      },
+      "license": "GPL-3.0",
+      "stars": 39588,
+      "charts": {}
+    },
+    "adminer": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T10:14:29Z",
+      "lastReleaseAt": "2026-12-25T10:15:22Z",
+      "commitsLastYear": 1297,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 98
+      },
+      "license": null,
+      "stars": 8006,
+      "charts": {}
+    },
+    "airflow": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:45:42Z",
+      "lastReleaseAt": "2026-12-14T12:49:14Z",
+      "commitsLastYear": 9429,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 12
+      },
+      "license": "Apache-2.0",
+      "stars": 48096,
+      "charts": {}
+    },
+    "alertmanager": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-19T16:58:36Z",
+      "lastReleaseAt": "2026-11-24T22:47:20Z",
+      "commitsLastYear": 691,
+      "recentCommits": {
+        "sampled": 58,
+        "byTopAuthor": 15
+      },
+      "license": "Apache-2.0",
+      "stars": 8769,
+      "charts": {}
+    },
+    "argocd": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T07:54:29Z",
+      "lastReleaseAt": "2026-12-16T16:10:28Z",
+      "commitsLastYear": 2612,
+      "recentCommits": {
+        "sampled": 60,
+        "byTopAuthor": 5
+      },
+      "license": "Apache-2.0",
+      "stars": 24940,
+      "charts": {}
+    },
+    "audiobookshelf": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T16:29:46Z",
+      "lastReleaseAt": "2026-12-22T23:33:32Z",
+      "commitsLastYear": 596,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 59
+      },
+      "license": "GPL-3.0",
+      "stars": 15476,
+      "charts": {}
+    },
+    "authelia": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T05:56:46Z",
+      "lastReleaseAt": "2026-09-17T12:13:30Z",
+      "commitsLastYear": 2861,
+      "recentCommits": {
+        "sampled": 6,
+        "byTopAuthor": 5
+      },
+      "license": "Apache-2.0",
+      "stars": 30026,
+      "charts": {}
+    },
+    "authentik": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T17:11:24Z",
+      "lastReleaseAt": "2026-12-17T16:07:10Z",
+      "commitsLastYear": 5765,
+      "recentCommits": {
+        "sampled": 62,
+        "byTopAuthor": 57
+      },
+      "license": null,
+      "stars": 26789,
+      "charts": {}
+    },
     "baserow": {
       "archivedAt": null,
       "lastCommitAt": "2026-12-24T15:13:51Z",
@@ -11,7 +115,151 @@
         "byTopAuthor": 42
       },
       "license": null,
-      "stars": 6609
+      "stars": 6609,
+      "charts": {}
+    },
+    "bookstack": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-16T11:55:21Z",
+      "lastReleaseAt": "2026-12-16T12:12:32Z",
+      "commitsLastYear": 424,
+      "recentCommits": {
+        "sampled": 99,
+        "byTopAuthor": 86
+      },
+      "license": "MIT",
+      "stars": 19191,
+      "charts": {}
+    },
+    "caddy": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T13:40:13Z",
+      "lastReleaseAt": "2026-11-05T01:30:24Z",
+      "commitsLastYear": 509,
+      "recentCommits": {
+        "sampled": 98,
+        "byTopAuthor": 29
+      },
+      "license": "Apache-2.0",
+      "stars": 80514,
+      "charts": {}
+    },
+    "cadvisor": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T14:27:49Z",
+      "lastReleaseAt": "2026-12-24T14:30:56Z",
+      "commitsLastYear": 80,
+      "recentCommits": {
+        "sampled": 75,
+        "byTopAuthor": 21
+      },
+      "license": null,
+      "stars": 19623,
+      "charts": {}
+    },
+    "cassandra": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-22T11:59:58Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 1246,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 22
+      },
+      "license": "Apache-2.0",
+      "stars": 10208,
+      "charts": {}
+    },
+    "cert-manager": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T20:38:43Z",
+      "lastReleaseAt": "2026-12-17T16:31:26Z",
+      "commitsLastYear": 1539,
+      "recentCommits": {
+        "sampled": 27,
+        "byTopAuthor": 14
+      },
+      "license": "Apache-2.0",
+      "stars": 14227,
+      "charts": {}
+    },
+    "clickhouse": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:05:13Z",
+      "lastReleaseAt": "2026-12-27T08:08:58Z",
+      "commitsLastYear": 158426,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 72
+      },
+      "license": "Apache-2.0",
+      "stars": 51792,
+      "charts": {}
+    },
+    "cockroachdb": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-02T20:27:31Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 6419,
+      "recentCommits": {
+        "sampled": 84,
+        "byTopAuthor": 26
+      },
+      "license": null,
+      "stars": 32752,
+      "charts": {}
+    },
+    "consul": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-07T08:48:56Z",
+      "lastReleaseAt": "2026-12-01T16:53:19Z",
+      "commitsLastYear": 290,
+      "recentCommits": {
+        "sampled": 99,
+        "byTopAuthor": 12
+      },
+      "license": null,
+      "stars": 30163,
+      "charts": {}
+    },
+    "couchdb": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T23:03:31Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 480,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 52
+      },
+      "license": "Apache-2.0",
+      "stars": 7033,
+      "charts": {}
+    },
+    "dashy": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T00:23:45Z",
+      "lastReleaseAt": "2026-11-22T22:27:29Z",
+      "commitsLastYear": 1223,
+      "recentCommits": {
+        "sampled": 79,
+        "byTopAuthor": 61
+      },
+      "license": "MIT",
+      "stars": 27303,
+      "charts": {}
+    },
+    "dify": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T12:47:10Z",
+      "lastReleaseAt": "2026-12-25T04:20:58Z",
+      "commitsLastYear": 8389,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 56
+      },
+      "license": null,
+      "stars": 163807,
+      "charts": {}
     },
     "directus": {
       "archivedAt": null,
@@ -23,7 +271,47 @@
         "byTopAuthor": 29
       },
       "license": null,
-      "stars": 39552
+      "stars": 39553,
+      "charts": {}
+    },
+    "distribution": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T10:53:25Z",
+      "lastReleaseAt": "2026-12-21T19:34:00Z",
+      "commitsLastYear": 528,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 74
+      },
+      "license": "Apache-2.0",
+      "stars": 10748,
+      "charts": {}
+    },
+    "dozzle": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T03:44:35Z",
+      "lastReleaseAt": "2026-12-25T18:18:14Z",
+      "commitsLastYear": 1413,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 57
+      },
+      "license": "MIT",
+      "stars": 15234,
+      "charts": {}
+    },
+    "dragonfly": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T09:13:36Z",
+      "lastReleaseAt": "2026-12-16T19:48:23Z",
+      "commitsLastYear": 1687,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 25
+      },
+      "license": null,
+      "stars": 32108,
+      "charts": {}
     },
     "elasticsearch": {
       "archivedAt": null,
@@ -35,7 +323,47 @@
         "byTopAuthor": 21
       },
       "license": null,
-      "stars": 79670
+      "stars": 79671,
+      "charts": {}
+    },
+    "envoy": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T19:18:14Z",
+      "lastReleaseAt": "2026-10-27T01:51:56Z",
+      "commitsLastYear": 4361,
+      "recentCommits": {
+        "sampled": 89,
+        "byTopAuthor": 16
+      },
+      "license": "Apache-2.0",
+      "stars": 29473,
+      "charts": {}
+    },
+    "external-dns": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T15:34:14Z",
+      "lastReleaseAt": "2026-11-19T17:15:01Z",
+      "commitsLastYear": 565,
+      "recentCommits": {
+        "sampled": 89,
+        "byTopAuthor": 16
+      },
+      "license": "Apache-2.0",
+      "stars": 9193,
+      "charts": {}
+    },
+    "ferretdb": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-02-07T11:20:54Z",
+      "lastReleaseAt": "2025-11-10T17:47:20Z",
+      "commitsLastYear": 1,
+      "recentCommits": {
+        "sampled": 1,
+        "byTopAuthor": 1
+      },
+      "license": "Apache-2.0",
+      "stars": 11120,
+      "charts": {}
     },
     "filebrowser": {
       "archivedAt": "2026-08-31T08:25:25Z",
@@ -47,7 +375,34 @@
         "byTopAuthor": 77
       },
       "license": "Apache-2.0",
-      "stars": 35795
+      "stars": 35795,
+      "charts": {}
+    },
+    "freshrss": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T11:13:40Z",
+      "lastReleaseAt": "2026-12-24T13:58:25Z",
+      "commitsLastYear": 999,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 17
+      },
+      "license": "AGPL-3.0",
+      "stars": 16896,
+      "charts": {}
+    },
+    "frigate": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:22:01Z",
+      "lastReleaseAt": "2026-12-06T19:12:18Z",
+      "commitsLastYear": 1722,
+      "recentCommits": {
+        "sampled": 35,
+        "byTopAuthor": 19
+      },
+      "license": "MIT",
+      "stars": 38989,
+      "charts": {}
     },
     "garage": {
       "archivedAt": null,
@@ -59,7 +414,21 @@
         "byTopAuthor": 30
       },
       "license": "AGPL-3.0",
-      "stars": 5090
+      "stars": 5090,
+      "charts": {}
+    },
+    "ghost": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:38:40Z",
+      "lastReleaseAt": "2026-12-22T15:14:58Z",
+      "commitsLastYear": 8269,
+      "recentCommits": {
+        "sampled": 2,
+        "byTopAuthor": 1
+      },
+      "license": "MIT",
+      "stars": 56105,
+      "charts": {}
     },
     "gitea": {
       "archivedAt": null,
@@ -71,7 +440,8 @@
         "byTopAuthor": 14
       },
       "license": "MIT",
-      "stars": 59877
+      "stars": 59877,
+      "charts": {}
     },
     "grafana": {
       "archivedAt": null,
@@ -83,7 +453,91 @@
         "byTopAuthor": 10
       },
       "license": "AGPL-3.0",
-      "stars": 78604
+      "stars": 78604,
+      "charts": {
+        "grafana": {
+          "latestVersion": "10.5.15",
+          "deprecated": true
+        }
+      }
+    },
+    "grafana-agent": {
+      "archivedAt": "2026-07-28T10:18:33Z",
+      "lastCommitAt": "2026-03-25T08:09:31Z",
+      "lastReleaseAt": "2025-09-09T19:14:08Z",
+      "commitsLastYear": 7,
+      "recentCommits": {
+        "sampled": 7,
+        "byTopAuthor": 5
+      },
+      "license": "Apache-2.0",
+      "stars": 1762,
+      "charts": {}
+    },
+    "grafana-alloy": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-23T22:11:00Z",
+      "lastReleaseAt": "2026-12-14T12:23:43Z",
+      "commitsLastYear": 1616,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 20
+      },
+      "license": "Apache-2.0",
+      "stars": 3806,
+      "charts": {}
+    },
+    "haproxy": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-23T16:28:41Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 3642,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 36
+      },
+      "license": null,
+      "stars": 7088,
+      "charts": {}
+    },
+    "harbor": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T04:31:46Z",
+      "lastReleaseAt": "2026-11-12T13:03:11Z",
+      "commitsLastYear": 447,
+      "recentCommits": {
+        "sampled": 70,
+        "byTopAuthor": 31
+      },
+      "license": "Apache-2.0",
+      "stars": 30282,
+      "charts": {}
+    },
+    "heimdall": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:43:35Z",
+      "lastReleaseAt": "2026-12-27T14:43:51Z",
+      "commitsLastYear": 204,
+      "recentCommits": {
+        "sampled": 98,
+        "byTopAuthor": 86
+      },
+      "license": "MIT",
+      "stars": 9451,
+      "charts": {}
+    },
+    "home-assistant": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:40:24Z",
+      "lastReleaseAt": "2026-12-19T21:13:25Z",
+      "commitsLastYear": 26395,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 6
+      },
+      "license": "Apache-2.0",
+      "stars": 93340,
+      "charts": {}
     },
     "homepage": {
       "archivedAt": null,
@@ -95,7 +549,8 @@
         "byTopAuthor": 43
       },
       "license": "GPL-3.0",
-      "stars": 34272
+      "stars": 34272,
+      "charts": {}
     },
     "immich": {
       "archivedAt": null,
@@ -107,7 +562,21 @@
         "byTopAuthor": 29
       },
       "license": "AGPL-3.0",
-      "stars": 124410
+      "stars": 124410,
+      "charts": {}
+    },
+    "influxdb": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-10-22T23:55:21Z",
+      "lastReleaseAt": "2026-12-21T17:45:46Z",
+      "commitsLastYear": 64,
+      "recentCommits": {
+        "sampled": 62,
+        "byTopAuthor": 17
+      },
+      "license": "Apache-2.0",
+      "stars": 31915,
+      "charts": {}
     },
     "ingress-nginx": {
       "archivedAt": "2026-03-24T10:21:57Z",
@@ -119,7 +588,21 @@
         "byTopAuthor": 65
       },
       "license": "Apache-2.0",
-      "stars": 19410
+      "stars": 19410,
+      "charts": {}
+    },
+    "jaeger": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:34:30Z",
+      "lastReleaseAt": "2026-11-05T06:31:29Z",
+      "commitsLastYear": 1279,
+      "recentCommits": {
+        "sampled": 26,
+        "byTopAuthor": 3
+      },
+      "license": "Apache-2.0",
+      "stars": 23594,
+      "charts": {}
     },
     "jellyfin": {
       "archivedAt": null,
@@ -131,7 +614,186 @@
         "byTopAuthor": 49
       },
       "license": "GPL-2.0",
-      "stars": 60982
+      "stars": 60982,
+      "charts": {}
+    },
+    "jenkins": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T09:02:21Z",
+      "lastReleaseAt": "2026-12-22T20:50:27Z",
+      "commitsLastYear": 1373,
+      "recentCommits": {
+        "sampled": 68,
+        "byTopAuthor": 22
+      },
+      "license": "MIT",
+      "stars": 26868,
+      "charts": {}
+    },
+    "kafka": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:07:28Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 2307,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 8
+      },
+      "license": "Apache-2.0",
+      "stars": 34558,
+      "charts": {}
+    },
+    "kaniko": {
+      "archivedAt": "2025-06-03T14:38:15Z",
+      "lastCommitAt": "2025-06-03T14:36:10Z",
+      "lastReleaseAt": "2025-05-23T16:04:33Z",
+      "commitsLastYear": 0,
+      "recentCommits": {
+        "sampled": 0,
+        "byTopAuthor": 0
+      },
+      "license": "Apache-2.0",
+      "stars": 15739,
+      "charts": {}
+    },
+    "keycloak": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-23T18:57:46Z",
+      "lastReleaseAt": "2022-09-27T02:22:00Z",
+      "commitsLastYear": 3370,
+      "recentCommits": {
+        "sampled": 98,
+        "byTopAuthor": 11
+      },
+      "license": "Apache-2.0",
+      "stars": 38767,
+      "charts": {}
+    },
+    "kong": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T07:17:50Z",
+      "lastReleaseAt": "2026-11-19T10:33:35Z",
+      "commitsLastYear": 41,
+      "recentCommits": {
+        "sampled": 40,
+        "byTopAuthor": 14
+      },
+      "license": "Apache-2.0",
+      "stars": 44561,
+      "charts": {}
+    },
+    "kube-state-metrics": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-21T11:07:55Z",
+      "lastReleaseAt": "2026-12-09T17:06:20Z",
+      "commitsLastYear": 762,
+      "recentCommits": {
+        "sampled": 79,
+        "byTopAuthor": 72
+      },
+      "license": "Apache-2.0",
+      "stars": 6255,
+      "charts": {}
+    },
+    "kubernetes-dashboard": {
+      "archivedAt": "2026-01-21T11:41:51Z",
+      "lastCommitAt": "2026-01-05T10:50:31Z",
+      "lastReleaseAt": "2025-10-30T14:00:18Z",
+      "commitsLastYear": 1,
+      "recentCommits": {
+        "sampled": 1,
+        "byTopAuthor": 1
+      },
+      "license": "Apache-2.0",
+      "stars": 15386,
+      "charts": {}
+    },
+    "localai": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:32:17Z",
+      "lastReleaseAt": "2026-12-15T21:35:57Z",
+      "commitsLastYear": 7854,
+      "recentCommits": {
+        "sampled": 94,
+        "byTopAuthor": 93
+      },
+      "license": "MIT",
+      "stars": 51171,
+      "charts": {}
+    },
+    "localstack": {
+      "archivedAt": "2026-03-23T08:53:20Z",
+      "lastCommitAt": "2026-03-23T08:51:59Z",
+      "lastReleaseAt": "2026-02-26T16:57:42Z",
+      "commitsLastYear": 199,
+      "recentCommits": {
+        "sampled": 81,
+        "byTopAuthor": 18
+      },
+      "license": null,
+      "stars": 65073,
+      "charts": {}
+    },
+    "loki": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T14:29:21Z",
+      "lastReleaseAt": "2026-12-21T15:35:38Z",
+      "commitsLastYear": 3755,
+      "recentCommits": {
+        "sampled": 68,
+        "byTopAuthor": 22
+      },
+      "license": "AGPL-3.0",
+      "stars": 29694,
+      "charts": {
+        "loki-stack": {
+          "latestVersion": "2.10.3",
+          "deprecated": true
+        },
+        "loki-distributed": {
+          "latestVersion": "0.80.6",
+          "deprecated": true
+        }
+      }
+    },
+    "longhorn": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T13:18:45Z",
+      "lastReleaseAt": "2026-12-15T00:31:54Z",
+      "commitsLastYear": 295,
+      "recentCommits": {
+        "sampled": 81,
+        "byTopAuthor": 23
+      },
+      "license": "Apache-2.0",
+      "stars": 8122,
+      "charts": {}
+    },
+    "mailhog": {
+      "archivedAt": null,
+      "lastCommitAt": "2022-08-02T11:00:45Z",
+      "lastReleaseAt": "2020-08-11T18:04:41Z",
+      "commitsLastYear": 0,
+      "recentCommits": {
+        "sampled": 0,
+        "byTopAuthor": 0
+      },
+      "license": "MIT",
+      "stars": 16225,
+      "charts": {}
+    },
+    "mailpit": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T02:19:56Z",
+      "lastReleaseAt": "2026-12-13T07:21:23Z",
+      "commitsLastYear": 618,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 90
+      },
+      "license": "MIT",
+      "stars": 11297,
+      "charts": {}
     },
     "mariadb": {
       "archivedAt": null,
@@ -143,7 +805,47 @@
         "byTopAuthor": 20
       },
       "license": "GPL-2.0",
-      "stars": 8872
+      "stars": 8872,
+      "charts": {}
+    },
+    "matomo": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-22T13:34:16Z",
+      "lastReleaseAt": "2026-12-22T18:23:34Z",
+      "commitsLastYear": 1191,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 37
+      },
+      "license": "GPL-3.0",
+      "stars": 22131,
+      "charts": {}
+    },
+    "mattermost": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T05:17:36Z",
+      "lastReleaseAt": "2026-12-24T15:32:59Z",
+      "commitsLastYear": 2799,
+      "recentCommits": {
+        "sampled": 76,
+        "byTopAuthor": 27
+      },
+      "license": null,
+      "stars": 39971,
+      "charts": {}
+    },
+    "meilisearch": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-21T13:32:45Z",
+      "lastReleaseAt": "2026-12-17T13:57:52Z",
+      "commitsLastYear": 1946,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 36
+      },
+      "license": null,
+      "stars": 60338,
+      "charts": {}
     },
     "memcached": {
       "archivedAt": null,
@@ -155,7 +857,60 @@
         "byTopAuthor": 86
       },
       "license": "BSD-3-Clause",
-      "stars": 14337
+      "stars": 14337,
+      "charts": {}
+    },
+    "metabase": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T06:47:13Z",
+      "lastReleaseAt": "2026-12-22T18:56:24Z",
+      "commitsLastYear": 8173,
+      "recentCommits": {
+        "sampled": 92,
+        "byTopAuthor": 20
+      },
+      "license": null,
+      "stars": 51142,
+      "charts": {}
+    },
+    "metrics-server": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-18T15:53:47Z",
+      "lastReleaseAt": "2026-12-18T15:20:09Z",
+      "commitsLastYear": 177,
+      "recentCommits": {
+        "sampled": 36,
+        "byTopAuthor": 11
+      },
+      "license": "Apache-2.0",
+      "stars": 6818,
+      "charts": {}
+    },
+    "milvus": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T12:27:32Z",
+      "lastReleaseAt": "2026-12-16T04:03:10Z",
+      "commitsLastYear": 2974,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 11
+      },
+      "license": "Apache-2.0",
+      "stars": 46958,
+      "charts": {}
+    },
+    "miniflux": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T01:20:23Z",
+      "lastReleaseAt": "2026-12-24T01:20:06Z",
+      "commitsLastYear": 669,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 60
+      },
+      "license": "Apache-2.0",
+      "stars": 10088,
+      "charts": {}
     },
     "minio": {
       "archivedAt": "2026-04-25T05:40:36Z",
@@ -167,7 +922,8 @@
         "byTopAuthor": 2
       },
       "license": "AGPL-3.0",
-      "stars": 61283
+      "stars": 61283,
+      "charts": {}
     },
     "mongodb": {
       "archivedAt": null,
@@ -179,7 +935,34 @@
         "byTopAuthor": 6
       },
       "license": null,
-      "stars": 28862
+      "stars": 28862,
+      "charts": {}
+    },
+    "mosquitto": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-10T10:44:23Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 407,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 99
+      },
+      "license": null,
+      "stars": 11603,
+      "charts": {}
+    },
+    "mysql": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-11-24T11:13:59Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 2515,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 16
+      },
+      "license": null,
+      "stars": 12562,
+      "charts": {}
     },
     "n8n": {
       "archivedAt": null,
@@ -191,7 +974,60 @@
         "byTopAuthor": 5
       },
       "license": null,
-      "stars": 215721
+      "stars": 215721,
+      "charts": {}
+    },
+    "nats": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-23T15:57:00Z",
+      "lastReleaseAt": "2026-12-15T14:28:55Z",
+      "commitsLastYear": 2241,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 39
+      },
+      "license": "Apache-2.0",
+      "stars": 21450,
+      "charts": {}
+    },
+    "navidrome": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T02:10:36Z",
+      "lastReleaseAt": "2026-12-22T22:38:11Z",
+      "commitsLastYear": 998,
+      "recentCommits": {
+        "sampled": 99,
+        "byTopAuthor": 92
+      },
+      "license": "GPL-3.0",
+      "stars": 25586,
+      "charts": {}
+    },
+    "neo4j": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-08T09:26:23Z",
+      "lastReleaseAt": "2017-09-15T12:28:27Z",
+      "commitsLastYear": 2483,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 8
+      },
+      "license": "GPL-3.0",
+      "stars": 17639,
+      "charts": {}
+    },
+    "netdata": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:20:29Z",
+      "lastReleaseAt": "2026-12-17T19:27:40Z",
+      "commitsLastYear": 3769,
+      "recentCommits": {
+        "sampled": 89,
+        "byTopAuthor": 71
+      },
+      "license": "GPL-3.0",
+      "stars": 82056,
+      "charts": {}
     },
     "nextcloud": {
       "archivedAt": null,
@@ -203,7 +1039,21 @@
         "byTopAuthor": 10
       },
       "license": "AGPL-3.0",
-      "stars": 38056
+      "stars": 38056,
+      "charts": {}
+    },
+    "nexus": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-04T20:19:05Z",
+      "lastReleaseAt": "2026-11-05T20:26:35Z",
+      "commitsLastYear": 136,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 16
+      },
+      "license": "EPL-1.0",
+      "stars": 2730,
+      "charts": {}
     },
     "nginx": {
       "archivedAt": null,
@@ -215,7 +1065,21 @@
         "byTopAuthor": 28
       },
       "license": "BSD-2-Clause",
-      "stars": 34699
+      "stars": 34700,
+      "charts": {}
+    },
+    "nginx-proxy-manager": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-21T02:16:47Z",
+      "lastReleaseAt": "2026-11-19T03:10:53Z",
+      "commitsLastYear": 706,
+      "recentCommits": {
+        "sampled": 94,
+        "byTopAuthor": 72
+      },
+      "license": "MIT",
+      "stars": 35109,
+      "charts": {}
     },
     "nocodb": {
       "archivedAt": null,
@@ -227,7 +1091,73 @@
         "byTopAuthor": 31
       },
       "license": null,
-      "stars": 65857
+      "stars": 65857,
+      "charts": {}
+    },
+    "node-exporter": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-19T17:04:10Z",
+      "lastReleaseAt": "2026-11-19T20:29:54Z",
+      "commitsLastYear": 222,
+      "recentCommits": {
+        "sampled": 64,
+        "byTopAuthor": 18
+      },
+      "license": "Apache-2.0",
+      "stars": 14077,
+      "charts": {}
+    },
+    "node-red": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-18T18:15:37Z",
+      "lastReleaseAt": "2026-12-18T11:22:24Z",
+      "commitsLastYear": 1060,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 90
+      },
+      "license": "Apache-2.0",
+      "stars": 24035,
+      "charts": {}
+    },
+    "nomad": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-03T14:27:33Z",
+      "lastReleaseAt": "2026-10-29T15:52:56Z",
+      "commitsLastYear": 670,
+      "recentCommits": {
+        "sampled": 94,
+        "byTopAuthor": 31
+      },
+      "license": null,
+      "stars": 17190,
+      "charts": {}
+    },
+    "ollama": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T07:23:49Z",
+      "lastReleaseAt": "2026-12-24T04:43:37Z",
+      "commitsLastYear": 1347,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 57
+      },
+      "license": "MIT",
+      "stars": 191590,
+      "charts": {}
+    },
+    "open-webui": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-19T01:35:28Z",
+      "lastReleaseAt": "2026-12-18T17:17:32Z",
+      "commitsLastYear": 7800,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 52
+      },
+      "license": null,
+      "stars": 162232,
+      "charts": {}
     },
     "openbao": {
       "archivedAt": null,
@@ -239,7 +1169,8 @@
         "byTopAuthor": 10
       },
       "license": "MPL-2.0",
-      "stars": 9858
+      "stars": 9858,
+      "charts": {}
     },
     "opensearch": {
       "archivedAt": null,
@@ -251,7 +1182,86 @@
         "byTopAuthor": 7
       },
       "license": "Apache-2.0",
-      "stars": 14193
+      "stars": 14193,
+      "charts": {}
+    },
+    "outline": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T17:48:30Z",
+      "lastReleaseAt": "2026-12-22T05:28:44Z",
+      "commitsLastYear": 2770,
+      "recentCommits": {
+        "sampled": 52,
+        "byTopAuthor": 49
+      },
+      "license": null,
+      "stars": 41702,
+      "charts": {}
+    },
+    "overseerr": {
+      "archivedAt": "2026-02-15T21:50:26Z",
+      "lastCommitAt": "2026-02-15T00:55:10Z",
+      "lastReleaseAt": "2026-02-15T18:18:07Z",
+      "commitsLastYear": 3,
+      "recentCommits": {
+        "sampled": 3,
+        "byTopAuthor": 3
+      },
+      "license": "MIT",
+      "stars": 4943,
+      "charts": {}
+    },
+    "paperless-ngx": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T04:31:49Z",
+      "lastReleaseAt": "2026-12-21T19:31:36Z",
+      "commitsLastYear": 1957,
+      "recentCommits": {
+        "sampled": 68,
+        "byTopAuthor": 51
+      },
+      "license": "GPL-3.0",
+      "stars": 49868,
+      "charts": {}
+    },
+    "pgadmin": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-22T17:11:19Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 1107,
+      "recentCommits": {
+        "sampled": 92,
+        "byTopAuthor": 61
+      },
+      "license": null,
+      "stars": 3985,
+      "charts": {}
+    },
+    "photoprism": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T15:01:16Z",
+      "lastReleaseAt": "2026-12-23T16:33:05Z",
+      "commitsLastYear": 4100,
+      "recentCommits": {
+        "sampled": 98,
+        "byTopAuthor": 81
+      },
+      "license": null,
+      "stars": 40583,
+      "charts": {}
+    },
+    "phpmyadmin": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:11:24Z",
+      "lastReleaseAt": "2025-10-08T04:00:54Z",
+      "commitsLastYear": 2100,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 33
+      },
+      "license": "GPL-2.0",
+      "stars": 7997,
+      "charts": {}
     },
     "pi-hole": {
       "archivedAt": null,
@@ -263,7 +1273,21 @@
         "byTopAuthor": 36
       },
       "license": null,
-      "stars": 63066
+      "stars": 63066,
+      "charts": {}
+    },
+    "plausible": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T18:25:11Z",
+      "lastReleaseAt": "2026-11-23T17:07:28Z",
+      "commitsLastYear": 682,
+      "recentCommits": {
+        "sampled": 79,
+        "byTopAuthor": 24
+      },
+      "license": "AGPL-3.0",
+      "stars": 30247,
+      "charts": {}
     },
     "portainer": {
       "archivedAt": null,
@@ -275,7 +1299,8 @@
         "byTopAuthor": 29
       },
       "license": "Zlib",
-      "stars": 39077
+      "stars": 39077,
+      "charts": {}
     },
     "postgres": {
       "archivedAt": null,
@@ -287,7 +1312,8 @@
         "byTopAuthor": 18
       },
       "license": null,
-      "stars": 23370
+      "stars": 23370,
+      "charts": {}
     },
     "prometheus": {
       "archivedAt": null,
@@ -299,7 +1325,39 @@
         "byTopAuthor": 35
       },
       "license": "Apache-2.0",
-      "stars": 68475
+      "stars": 68475,
+      "charts": {}
+    },
+    "promtail": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T14:29:21Z",
+      "lastReleaseAt": "2026-12-21T15:35:38Z",
+      "commitsLastYear": 3755,
+      "recentCommits": {
+        "sampled": 68,
+        "byTopAuthor": 22
+      },
+      "license": "AGPL-3.0",
+      "stars": 29694,
+      "charts": {
+        "promtail": {
+          "latestVersion": "6.17.1",
+          "deprecated": true
+        }
+      }
+    },
+    "qdrant": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-21T14:47:44Z",
+      "lastReleaseAt": "2026-12-21T17:30:50Z",
+      "commitsLastYear": 2684,
+      "recentCommits": {
+        "sampled": 99,
+        "byTopAuthor": 28
+      },
+      "license": "Apache-2.0",
+      "stars": 36195,
+      "charts": {}
     },
     "rabbitmq": {
       "archivedAt": null,
@@ -311,7 +1369,21 @@
         "byTopAuthor": 30
       },
       "license": null,
-      "stars": 14023
+      "stars": 14023,
+      "charts": {}
+    },
+    "readarr": {
+      "archivedAt": "2025-06-27T10:18:08Z",
+      "lastCommitAt": "2025-06-27T10:17:54Z",
+      "lastReleaseAt": "2025-06-15T06:22:22Z",
+      "commitsLastYear": 0,
+      "recentCommits": {
+        "sampled": 0,
+        "byTopAuthor": 0
+      },
+      "license": "GPL-3.0",
+      "stars": 3455,
+      "charts": {}
     },
     "redis": {
       "archivedAt": null,
@@ -323,7 +1395,21 @@
         "byTopAuthor": 12
       },
       "license": null,
-      "stars": 78153
+      "stars": 78153,
+      "charts": {}
+    },
+    "rocketchat": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T16:18:11Z",
+      "lastReleaseAt": "2026-12-23T00:25:37Z",
+      "commitsLastYear": 2787,
+      "recentCommits": {
+        "sampled": 91,
+        "byTopAuthor": 28
+      },
+      "license": null,
+      "stars": 46905,
+      "charts": {}
     },
     "rustfs": {
       "archivedAt": null,
@@ -335,7 +1421,8 @@
         "byTopAuthor": 56
       },
       "license": "Apache-2.0",
-      "stars": 37591
+      "stars": 37591,
+      "charts": {}
     },
     "seaweedfs": {
       "archivedAt": null,
@@ -347,7 +1434,108 @@
         "byTopAuthor": 38
       },
       "license": "Apache-2.0",
-      "stars": 36787
+      "stars": 36787,
+      "charts": {}
+    },
+    "sonarqube": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T20:05:54Z",
+      "lastReleaseAt": "2026-12-03T12:10:48Z",
+      "commitsLastYear": 1803,
+      "recentCommits": {
+        "sampled": 42,
+        "byTopAuthor": 6
+      },
+      "license": "LGPL-3.0",
+      "stars": 11290,
+      "charts": {}
+    },
+    "stirling-pdf": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T13:27:28Z",
+      "lastReleaseAt": "2026-12-24T16:37:52Z",
+      "commitsLastYear": 2234,
+      "recentCommits": {
+        "sampled": 92,
+        "byTopAuthor": 29
+      },
+      "license": null,
+      "stars": 100000,
+      "charts": {}
+    },
+    "superset": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T14:42:52Z",
+      "lastReleaseAt": "2026-12-20T17:31:15Z",
+      "commitsLastYear": 7677,
+      "recentCommits": {
+        "sampled": 90,
+        "byTopAuthor": 28
+      },
+      "license": "Apache-2.0",
+      "stars": 76155,
+      "charts": {}
+    },
+    "synapse": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-23T19:04:20Z",
+      "lastReleaseAt": "2026-12-17T08:52:30Z",
+      "commitsLastYear": 950,
+      "recentCommits": {
+        "sampled": 97,
+        "byTopAuthor": 24
+      },
+      "license": "AGPL-3.0",
+      "stars": 4906,
+      "charts": {}
+    },
+    "syncthing": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T09:07:04Z",
+      "lastReleaseAt": "2026-12-27T08:38:35Z",
+      "commitsLastYear": 264,
+      "recentCommits": {
+        "sampled": 96,
+        "byTopAuthor": 64
+      },
+      "license": "MPL-2.0",
+      "stars": 92223,
+      "charts": {}
+    },
+    "tempo": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-25T08:26:23Z",
+      "lastReleaseAt": "2026-12-10T12:14:14Z",
+      "commitsLastYear": 1434,
+      "recentCommits": {
+        "sampled": 54,
+        "byTopAuthor": 5
+      },
+      "license": "AGPL-3.0",
+      "stars": 5640,
+      "charts": {
+        "tempo": {
+          "latestVersion": "1.24.4",
+          "deprecated": true
+        },
+        "tempo-distributed": {
+          "latestVersion": "1.61.3",
+          "deprecated": true
+        }
+      }
+    },
+    "timescaledb": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-10T19:53:12Z",
+      "lastReleaseAt": "2026-12-10T18:56:25Z",
+      "commitsLastYear": 1438,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 92
+      },
+      "license": null,
+      "stars": 24012,
+      "charts": {}
     },
     "traefik": {
       "archivedAt": null,
@@ -359,7 +1547,34 @@
         "byTopAuthor": 28
       },
       "license": "MIT",
-      "stars": 66202
+      "stars": 66203,
+      "charts": {}
+    },
+    "typesense": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-14T14:01:39Z",
+      "lastReleaseAt": "2026-04-19T16:00:09Z",
+      "commitsLastYear": 242,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 63
+      },
+      "license": "GPL-3.0",
+      "stars": 27299,
+      "charts": {}
+    },
+    "umami": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-03T01:22:02Z",
+      "lastReleaseAt": "2026-12-02T23:12:08Z",
+      "commitsLastYear": 1585,
+      "recentCommits": {
+        "sampled": 99,
+        "byTopAuthor": 56
+      },
+      "license": "MIT",
+      "stars": 41082,
+      "charts": {}
     },
     "uptime-kuma": {
       "archivedAt": null,
@@ -371,7 +1586,8 @@
         "byTopAuthor": 25
       },
       "license": "MIT",
-      "stars": 95974
+      "stars": 95975,
+      "charts": {}
     },
     "valkey": {
       "archivedAt": null,
@@ -383,7 +1599,8 @@
         "byTopAuthor": 9
       },
       "license": "BSD-3-Clause",
-      "stars": 28179
+      "stars": 28179,
+      "charts": {}
     },
     "vault": {
       "archivedAt": null,
@@ -395,7 +1612,8 @@
         "byTopAuthor": 71
       },
       "license": null,
-      "stars": 36726
+      "stars": 36726,
+      "charts": {}
     },
     "vaultwarden": {
       "archivedAt": null,
@@ -407,7 +1625,21 @@
         "byTopAuthor": 26
       },
       "license": "AGPL-3.0",
-      "stars": 73387
+      "stars": 73388,
+      "charts": {}
+    },
+    "velero": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-24T06:06:29Z",
+      "lastReleaseAt": "2026-11-30T06:26:55Z",
+      "commitsLastYear": 1251,
+      "recentCommits": {
+        "sampled": 95,
+        "byTopAuthor": 15
+      },
+      "license": "Apache-2.0",
+      "stars": 10425,
+      "charts": {}
     },
     "watchtower": {
       "archivedAt": "2025-12-17T14:44:42Z",
@@ -419,7 +1651,99 @@
         "byTopAuthor": 0
       },
       "license": "Apache-2.0",
-      "stars": 24546
+      "stars": 24546,
+      "charts": {}
+    },
+    "weaviate": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-22T16:32:08Z",
+      "lastReleaseAt": "2026-12-10T10:37:53Z",
+      "commitsLastYear": 11477,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 54
+      },
+      "license": null,
+      "stars": 17021,
+      "charts": {}
+    },
+    "wikijs": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T09:43:13Z",
+      "lastReleaseAt": "2026-12-27T10:11:57Z",
+      "commitsLastYear": 602,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 100
+      },
+      "license": "AGPL-3.0",
+      "stars": 29544,
+      "charts": {}
+    },
+    "woodpecker": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T02:20:41Z",
+      "lastReleaseAt": "2026-11-25T12:54:23Z",
+      "commitsLastYear": 1518,
+      "recentCommits": {
+        "sampled": 54,
+        "byTopAuthor": 12
+      },
+      "license": "Apache-2.0",
+      "stars": 8463,
+      "charts": {}
+    },
+    "wordpress": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-27T11:00:45Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 3429,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 37
+      },
+      "license": null,
+      "stars": 21610,
+      "charts": {}
+    },
+    "zabbix": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-26T14:29:49Z",
+      "lastReleaseAt": null,
+      "commitsLastYear": 12274,
+      "recentCommits": {
+        "sampled": 100,
+        "byTopAuthor": 30
+      },
+      "license": "AGPL-3.0",
+      "stars": 6729,
+      "charts": {}
+    },
+    "zigbee2mqtt": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-01T22:21:06Z",
+      "lastReleaseAt": "2026-12-01T22:38:16Z",
+      "commitsLastYear": 490,
+      "recentCommits": {
+        "sampled": 85,
+        "byTopAuthor": 48
+      },
+      "license": "GPL-3.0",
+      "stars": 15963,
+      "charts": {}
+    },
+    "zitadel": {
+      "archivedAt": null,
+      "lastCommitAt": "2026-12-22T16:44:22Z",
+      "lastReleaseAt": "2026-12-22T17:02:57Z",
+      "commitsLastYear": 620,
+      "recentCommits": {
+        "sampled": 94,
+        "byTopAuthor": 27
+      },
+      "license": "AGPL-3.0",
+      "stars": 15923,
+      "charts": {}
     }
   }
 }
