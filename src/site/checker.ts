@@ -37,6 +37,21 @@ element('example').addEventListener('click', () => {
   show(check(EXAMPLE));
 });
 
+element('filter').addEventListener('input', (event) => {
+  filterDirectory((event.target as HTMLInputElement).value);
+});
+
+function filterDirectory(query: string): void {
+  const wanted = query.trim().toLowerCase();
+  const groups = [...document.querySelectorAll<HTMLElement>('.group')];
+  for (const group of groups) {
+    const entries = [...group.querySelectorAll('li')];
+    for (const entry of entries) entry.hidden = !entry.textContent!.toLowerCase().includes(wanted);
+    group.hidden = entries.every((entry) => entry.hidden);
+  }
+  element('no-match').hidden = groups.some((group) => !group.hidden);
+}
+
 function check(text: string): Html {
   try {
     return renderResult(checkManifest(text, catalog, snapshot, new Date()));

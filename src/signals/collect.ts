@@ -2,7 +2,7 @@ import type { Project } from '../catalog/catalog.ts';
 import type { ProjectSignals } from './types.ts';
 
 /** Kept low to stay clear of GitHub's secondary rate limits. */
-const CONCURRENCY = 6;
+const CONCURRENCY = 10;
 
 export interface Collection {
   signals: Record<string, ProjectSignals>;

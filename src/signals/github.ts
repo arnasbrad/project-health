@@ -1,5 +1,6 @@
 import type { GitHubClient } from './github-client.ts';
-import type { RepositorySignals } from './types.ts';
+import { DOCUMENT_FIELDS, toDocumentSignals, type DocumentsResponse } from './documents.ts';
+import type { DocumentSignals, RepositorySignals } from './types.ts';
 
 const YEAR_MS = 365 * 24 * 60 * 60 * 1000;
 
@@ -8,6 +9,7 @@ const QUERY = `query($owner: String!, $name: String!, $since: GitTimestamp!) {
     archivedAt
     stargazerCount
     licenseInfo { spdxId }
+    ${DOCUMENT_FIELDS}
     releases(first: 1, orderBy: { field: CREATED_AT, direction: DESC }) { nodes { publishedAt } }
     defaultBranchRef { target { ... on Commit {
       committedDate
@@ -35,12 +37,12 @@ export interface RepositoryResponse {
   } | null;
 }
 
-export async function fetchRepository(client: GitHubClient, repo: string, now: Date): Promise<RepositorySignals> {
+export async function fetchRepository(client: GitHubClient, repo: string, now: Date): Promise<RepositorySignals & DocumentSignals> {
   const [owner, name] = repo.split('/');
   const since = new Date(now.getTime() - YEAR_MS).toISOString();
-  const { repository } = await client.graphql<{ repository: RepositoryResponse | null }>(QUERY, { owner, name, since });
+  const { repository } = await client.graphql<{ repository: (RepositoryResponse & DocumentsResponse) | null }>(QUERY, { owner, name, since });
   if (!repository) throw new Error('Repository not found');
-  return toRepositorySignals(repository);
+  return { ...toRepositorySignals(repository), ...toDocumentSignals(repository) };
 }
 
 export function toRepositorySignals(repository: RepositoryResponse): RepositorySignals {

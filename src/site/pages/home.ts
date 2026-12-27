@@ -28,6 +28,9 @@ export function homePage(reports: readonly ProjectReport[], collectedAt: string,
   <section class="directory">
     <h2>${reports.length} projects tracked</h2>
     <p>Last checked ${formatDate(collectedAt)}</p>
+    <label for="filter">Find a project</label>
+    <input id="filter" type="search" autocomplete="off" spellcheck="false">
+    <p id="no-match" role="status" hidden>No tracked project matches that.</p>
     ${(['dead', 'caution', 'unknown', 'healthy'] as const).map((level) => directoryGroup(level, reports))}
   </section>
 </main>

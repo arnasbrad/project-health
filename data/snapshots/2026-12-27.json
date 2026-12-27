@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T14:55:51.305Z",
+  "collectedAt": "2026-12-27T15:10:03.852Z",
   "signals": {
     "adguard-home": {
       "archivedAt": null,
@@ -11,7 +11,7 @@
         "byTopAuthor": 28
       },
       "license": "GPL-3.0",
-      "stars": 39587,
+      "stars": 39588,
       "licenseFingerprint": "216d554ec3702d2d",
       "shutdownNotice": null,
       "charts": {}
@@ -215,7 +215,7 @@
       "archivedAt": null,
       "lastCommitAt": "2026-12-27T14:05:13Z",
       "lastReleaseAt": "2026-12-27T08:08:58Z",
-      "commitsLastYear": 158425,
+      "commitsLastYear": 158424,
       "recentCommits": {
         "sampled": 100,
         "byTopAuthor": 72
@@ -296,7 +296,7 @@
         "byTopAuthor": 56
       },
       "license": null,
-      "stars": 163808,
+      "stars": 163810,
       "licenseFingerprint": "bbed2f0e45161821",
       "shutdownNotice": null,
       "charts": {}
@@ -311,7 +311,7 @@
         "byTopAuthor": 29
       },
       "license": null,
-      "stars": 39553,
+      "stars": 39556,
       "licenseFingerprint": "46d55dd1e43bd33f",
       "shutdownNotice": null,
       "charts": {}
@@ -333,12 +333,12 @@
     },
     "dozzle": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-26T03:44:35Z",
+      "lastCommitAt": "2026-12-27T14:59:35Z",
       "lastReleaseAt": "2026-12-25T18:18:14Z",
-      "commitsLastYear": 1413,
+      "commitsLastYear": 1415,
       "recentCommits": {
         "sampled": 95,
-        "byTopAuthor": 57
+        "byTopAuthor": 56
       },
       "license": "MIT",
       "stars": 15234,
@@ -378,12 +378,12 @@
     },
     "envoy": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-26T19:18:14Z",
+      "lastCommitAt": "2026-12-27T15:01:18Z",
       "lastReleaseAt": "2026-10-27T01:51:56Z",
-      "commitsLastYear": 4361,
+      "commitsLastYear": 4363,
       "recentCommits": {
         "sampled": 89,
-        "byTopAuthor": 16
+        "byTopAuthor": 17
       },
       "license": "Apache-2.0",
       "stars": 29473,
@@ -453,11 +453,11 @@
     },
     "frigate": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T14:22:01Z",
+      "lastCommitAt": "2026-12-27T15:01:39Z",
       "lastReleaseAt": "2026-12-06T19:12:18Z",
-      "commitsLastYear": 1722,
+      "commitsLastYear": 1723,
       "recentCommits": {
-        "sampled": 35,
+        "sampled": 34,
         "byTopAuthor": 19
       },
       "license": "MIT",
@@ -616,7 +616,7 @@
         "byTopAuthor": 6
       },
       "license": "Apache-2.0",
-      "stars": 93341,
+      "stars": 93342,
       "licenseFingerprint": "ee1932feba8e303f",
       "shutdownNotice": null,
       "charts": {}
@@ -646,7 +646,7 @@
         "byTopAuthor": 29
       },
       "license": "AGPL-3.0",
-      "stars": 124410,
+      "stars": 124412,
       "licenseFingerprint": "bb3f23195a9d8532",
       "shutdownNotice": null,
       "charts": {}
@@ -728,9 +728,9 @@
     },
     "kafka": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T14:07:28Z",
+      "lastCommitAt": "2026-12-27T15:09:31Z",
       "lastReleaseAt": null,
-      "commitsLastYear": 2307,
+      "commitsLastYear": 2308,
       "recentCommits": {
         "sampled": 100,
         "byTopAuthor": 8
@@ -766,7 +766,7 @@
         "byTopAuthor": 11
       },
       "license": "Apache-2.0",
-      "stars": 38768,
+      "stars": 38769,
       "licenseFingerprint": "ee1932feba8e303f",
       "shutdownNotice": null,
       "charts": {}
@@ -818,9 +818,9 @@
     },
     "localai": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T14:32:17Z",
+      "lastCommitAt": "2026-12-27T14:55:03Z",
       "lastReleaseAt": "2026-12-15T21:35:57Z",
-      "commitsLastYear": 7854,
+      "commitsLastYear": 7855,
       "recentCommits": {
         "sampled": 94,
         "byTopAuthor": 93
@@ -1120,7 +1120,7 @@
         "byTopAuthor": 5
       },
       "license": null,
-      "stars": 215723,
+      "stars": 215724,
       "licenseFingerprint": "8617e9d0b9dd665d",
       "shutdownNotice": null,
       "charts": {}
@@ -1150,7 +1150,7 @@
         "byTopAuthor": 92
       },
       "license": "GPL-3.0",
-      "stars": 25586,
+      "stars": 25588,
       "licenseFingerprint": "6f269b8882a53ed8",
       "shutdownNotice": null,
       "charts": {}
@@ -1174,7 +1174,7 @@
       "archivedAt": null,
       "lastCommitAt": "2026-12-27T14:20:29Z",
       "lastReleaseAt": "2026-12-17T19:27:40Z",
-      "commitsLastYear": 3769,
+      "commitsLastYear": 3768,
       "recentCommits": {
         "sampled": 89,
         "byTopAuthor": 71
@@ -1240,7 +1240,7 @@
         "byTopAuthor": 72
       },
       "license": "MIT",
-      "stars": 35109,
+      "stars": 35110,
       "licenseFingerprint": "0639e2b4373c02fd",
       "shutdownNotice": null,
       "charts": {}
@@ -1315,7 +1315,7 @@
         "byTopAuthor": 57
       },
       "license": "MIT",
-      "stars": 191592,
+      "stars": 191594,
       "licenseFingerprint": "0639e2b4373c02fd",
       "shutdownNotice": null,
       "charts": {}
@@ -1405,7 +1405,7 @@
         "byTopAuthor": 51
       },
       "license": "GPL-3.0",
-      "stars": 49873,
+      "stars": 49877,
       "licenseFingerprint": "41975f0c8346d1a3",
       "shutdownNotice": null,
       "charts": {}
@@ -1465,7 +1465,7 @@
         "byTopAuthor": 36
       },
       "license": null,
-      "stars": 63066,
+      "stars": 63067,
       "licenseFingerprint": "84e6b472f7518ce6",
       "shutdownNotice": null,
       "charts": {}
@@ -1510,7 +1510,7 @@
         "byTopAuthor": 18
       },
       "license": null,
-      "stars": 23370,
+      "stars": 23371,
       "licenseFingerprint": "01ee107002f4fece",
       "shutdownNotice": null,
       "charts": {}
@@ -1525,7 +1525,7 @@
         "byTopAuthor": 35
       },
       "license": "Apache-2.0",
-      "stars": 68476,
+      "stars": 68477,
       "licenseFingerprint": "ee1932feba8e303f",
       "shutdownNotice": null,
       "charts": {}
@@ -1605,7 +1605,7 @@
         "byTopAuthor": 12
       },
       "license": null,
-      "stars": 78153,
+      "stars": 78154,
       "licenseFingerprint": "251cbe636aaf7932",
       "shutdownNotice": null,
       "charts": {}
@@ -1672,27 +1672,27 @@
     },
     "stirling-pdf": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T13:27:28Z",
+      "lastCommitAt": "2026-12-27T14:51:05Z",
       "lastReleaseAt": "2026-12-24T16:37:52Z",
-      "commitsLastYear": 2234,
+      "commitsLastYear": 2235,
       "recentCommits": {
         "sampled": 92,
         "byTopAuthor": 29
       },
       "license": null,
-      "stars": 100001,
+      "stars": 100002,
       "licenseFingerprint": "87e7f4c806c6eef2",
       "shutdownNotice": null,
       "charts": {}
     },
     "superset": {
       "archivedAt": null,
-      "lastCommitAt": "2026-12-27T14:42:52Z",
+      "lastCommitAt": "2026-12-27T14:58:31Z",
       "lastReleaseAt": "2026-12-20T17:31:15Z",
-      "commitsLastYear": 7677,
+      "commitsLastYear": 7678,
       "recentCommits": {
-        "sampled": 90,
-        "byTopAuthor": 28
+        "sampled": 89,
+        "byTopAuthor": 27
       },
       "license": "Apache-2.0",
       "stars": 76155,
@@ -1711,7 +1711,7 @@
       },
       "license": "AGPL-3.0",
       "stars": 4906,
-      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "licenseFingerprint": null,
       "shutdownNotice": null,
       "charts": {}
     },
@@ -1794,7 +1794,7 @@
         "byTopAuthor": 63
       },
       "license": "GPL-3.0",
-      "stars": 27299,
+      "stars": 27300,
       "licenseFingerprint": "216d554ec3702d2d",
       "shutdownNotice": null,
       "charts": {}
@@ -1809,7 +1809,7 @@
         "byTopAuthor": 56
       },
       "license": "MIT",
-      "stars": 41082,
+      "stars": 41083,
       "licenseFingerprint": "4d66e7c92c83735c",
       "shutdownNotice": null,
       "charts": {}
@@ -1869,7 +1869,7 @@
         "byTopAuthor": 26
       },
       "license": "AGPL-3.0",
-      "stars": 73388,
+      "stars": 73387,
       "licenseFingerprint": "3e6500ef9d88e7f0",
       "shutdownNotice": null,
       "charts": {}
@@ -1914,7 +1914,7 @@
         "byTopAuthor": 54
       },
       "license": null,
-      "stars": 17021,
+      "stars": 17022,
       "licenseFingerprint": "1c071ee91385b885",
       "shutdownNotice": null,
       "charts": {}

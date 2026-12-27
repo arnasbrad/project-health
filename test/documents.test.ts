@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { findShutdownNotice, fingerprintLicense } from '../src/signals/documents.ts';
+import { findShutdownNotice, fingerprintLicense, toDocumentSignals } from '../src/signals/documents.ts';
 
 test('finds shutdown announcements near the top of a README', () => {
   for (const line of [
@@ -12,6 +12,13 @@ test('finds shutdown announcements near the top of a README', () => {
   ]) {
     assert.equal(findShutdownNotice(`# Title\n\n${line}\n`), line);
   }
+});
+
+test('uses whichever licence and README files exist', () => {
+  const signals = toDocumentSignals({ license0: null, license8: { text: 'Terms' }, readme2: { text: 'Now retired: this is archived' } });
+  assert.equal(signals.licenseFingerprint, fingerprintLicense('Terms'));
+  assert.equal(signals.shutdownNotice, 'Now retired: this is archived');
+  assert.deepEqual(toDocumentSignals({}), { licenseFingerprint: null, shutdownNotice: null });
 });
 
 test('ignores ordinary READMEs and mentions further down', () => {

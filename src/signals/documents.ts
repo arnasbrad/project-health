@@ -1,6 +1,11 @@
 import { createHash } from 'node:crypto';
-import type { GitHubClient } from './github-client.ts';
 import type { DocumentSignals } from './types.ts';
+
+const LICENSE_FILES = [
+  ...['LICENSE', 'LICENSE.md', 'LICENSE.txt', 'license', 'license.txt', 'License.txt', 'LICENCE', 'LICENSE-Community.txt'],
+  ...['COPYING', 'COPYING.md', 'COPYING.txt', 'COPYRIGHT', 'COPYRIGHT.txt', 'LICENSE-APACHE', 'LICENSE-MIT', 'LICENSE-AGPL-3.0'],
+];
+const README_FILES = ['README.md', 'readme.md', 'README.rst', 'README', 'README.markdown', 'README.asciidoc', '.github/README.md'];
 
 /** Announcements sit at the top; further down, these words usually describe something else. */
 const README_LINES = 25;
@@ -15,15 +20,33 @@ const SHUTDOWN_PHRASES = [
 /** Lines that change with every year or release without changing the terms. */
 const ROUTINE_LICENSE_LINE = /copyright|\(c\)|©|^\W*(licensed work|change date|updated on)\b/i;
 
-export async function fetchDocuments(client: GitHubClient, repo: string): Promise<DocumentSignals> {
-  const [license, readme] = await Promise.all([
-    client.text(`repos/${repo}/license`),
-    client.text(`repos/${repo}/readme`),
-  ]);
+type Blob = { text: string | null } | null;
+export type DocumentsResponse = Record<`license${number}` | `readme${number}`, Blob>;
+
+/**
+ * Asks for every usual file name at once. One query per project keeps the daily
+ * job within the request limit GitHub sets for workflows.
+ */
+export const DOCUMENT_FIELDS = [
+  ...LICENSE_FILES.map((file, index) => blobField(`license${index}`, file)),
+  ...README_FILES.map((file, index) => blobField(`readme${index}`, file)),
+].join('\n    ');
+
+function blobField(alias: string, file: string): string {
+  return `${alias}: object(expression: "HEAD:${file}") { ... on Blob { text } }`;
+}
+
+export function toDocumentSignals(response: DocumentsResponse): DocumentSignals {
+  const license = firstText(LICENSE_FILES.map((_, index) => response[`license${index}`]));
+  const readme = firstText(README_FILES.map((_, index) => response[`readme${index}`]));
   return {
     licenseFingerprint: license === null ? null : fingerprintLicense(license),
     shutdownNotice: readme === null ? null : findShutdownNotice(readme),
   };
+}
+
+function firstText(blobs: (Blob | undefined)[]): string | null {
+  return blobs.find((blob) => blob?.text)?.text ?? null;
 }
 
 export function fingerprintLicense(text: string): string {
