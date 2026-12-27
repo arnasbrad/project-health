@@ -50,6 +50,11 @@ test('offers a lookup only when it could find something', () => {
   assert.doesNotMatch(unrecognisedSection(['registry.acme.internal/a/b']).markup, /look-up/);
 });
 
+test('suggests public image names without their tag, and never names from other registries', () => {
+  assert.match(unrecognisedSection(['ghcr.io/a/b:1.2']).markup, /issues\/new\?template=project\.yml&#38;title=Track\+ghcr\.io%2Fa%2Fb&#38;image=ghcr\.io%2Fa%2Fb"/);
+  assert.doesNotMatch(unrecognisedSection(['registry.acme.internal/a/b']).markup, /issues\/new/);
+});
+
 test('reports facts without ever calling an unreviewed project healthy', () => {
   const found = (repo: string, archived: boolean, lastCommitAt: string): [string, Lookup] => [repo, { status: 'found', repo, archived, lastCommitAt }];
   const lookups = new Map([

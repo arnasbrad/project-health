@@ -94,6 +94,7 @@ button.secondary { background: transparent; color: var(--ink); }
 .alternatives span { display: block; }
 .unrecognised { margin-top: 2.5rem; }
 .unrecognised ul { margin-top: .75rem; }
+.suggest { margin-left: .75rem; color: var(--muted); }
 .lookups li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
 
 .directory { padding-block: 5rem; }

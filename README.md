@@ -1,5 +1,7 @@
 # Is this project dying?
 
+https://dying.arnasbr.com
+
 Checks the open source projects you deploy and tells you which are dead, which have
 restrictive licences, and what to move to. Every finding links to its source.
 
@@ -48,5 +50,5 @@ or verdict changes, it opens an issue to review. Those are leads only: a verdict
 own when a repository is archived or goes quiet, and otherwise when someone edits the catalogue.
 
 - **New file format:** add a `ManifestReader` in `src/manifests`.
-- **New project:** add an entry to `data/catalog.json`. Notices need a source, ideally the
+- **New project:** [suggest it](https://github.com/arnasbrad/project-health/issues/new?template=project.yml), or add an entry to `data/catalog.json`. Notices need a source, ideally the
   project's own site or repository.

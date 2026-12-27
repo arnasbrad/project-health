@@ -1,7 +1,10 @@
+import { imageRepository } from '../images/reference.ts';
 import type { Lookup } from '../lookup/github.ts';
 import { guessRepository } from '../lookup/guess.ts';
 import { isQuiet } from '../verdict/assess.ts';
 import { html, type Html } from './html.ts';
+
+const NEW_ISSUE = 'https://github.com/arnasbrad/project-health/issues/new';
 
 /** Images outside the catalogue, with an offer to look up those we can guess a repository for. */
 export function unrecognisedSection(images: readonly string[]): Html {
@@ -9,7 +12,7 @@ export function unrecognisedSection(images: readonly string[]): Html {
   return html`<section class="unrecognised">
     <h3>Not covered yet</h3>
     <p>We haven’t reviewed these images, so this says nothing about their health.</p>
-    <ul>${images.map((image) => html`<li><code>${image}</code></li>`)}</ul>
+    <ul>${images.map((image) => html`<li><code>${image}</code> ${suggestLink(image)}</li>`)}</ul>
     ${
       canLookUp &&
       html`<div class="actions">
@@ -27,8 +30,16 @@ export function lookupSection(images: readonly string[], lookups: ReadonlyMap<st
     <p>We matched these to GitHub by name alone, so check that each repository is the right one. We haven’t reviewed their licences or notices.</p>
     <ul class="lookups">${images.map((image) => {
       const repo = guessRepository(image);
-      return html`<li><code>${image}</code> ${describe(repo === null ? undefined : lookups.get(repo), now)}</li>`;
+      return html`<li><code>${image}</code> ${suggestLink(image)} ${describe(repo === null ? undefined : lookups.get(repo), now)}</li>`;
     })}</ul>`;
+}
+
+/** Opens a prefilled public issue. Not offered for other registries, whose names may be private. */
+function suggestLink(image: string): Html | false {
+  if (guessRepository(image) === null) return false;
+  const name = imageRepository(image)!;
+  const query = new URLSearchParams({ template: 'project.yml', title: `Track ${name}`, image: name });
+  return html`<a class="suggest" href="${NEW_ISSUE}?${query.toString()}" aria-label="Suggest ${name}">Suggest this project</a>`;
 }
 
 function describe(lookup: Lookup | undefined, now: Date): Html {

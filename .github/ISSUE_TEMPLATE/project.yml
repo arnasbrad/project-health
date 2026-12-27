@@ -1,0 +1,22 @@
+name: Suggest a project
+description: Ask us to track an open source project that the site doesn't cover yet
+title: 'Track '
+body:
+  - type: input
+    id: image
+    attributes:
+      label: Container image
+      placeholder: ghcr.io/owner/name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      description: Leave this empty if you aren't sure.
+      placeholder: owner/name
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know?
+      description: For example a shutdown notice, a licence change, or what you moved to. Please link to a source.
