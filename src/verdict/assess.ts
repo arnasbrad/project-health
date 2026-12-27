@@ -63,8 +63,7 @@ function judgeRepository(project: Project, signals: ProjectSignals, now: Date): 
   }
 
   const findings: Finding[] = [];
-  const quietDays = (now.getTime() - Date.parse(signals.lastCommitAt)) / DAY_MS;
-  if (quietDays > QUIET_AFTER_DAYS) {
+  if (isQuiet(signals.lastCommitAt, now)) {
     // Silence alone can't tell an abandoned project from a finished one.
     const message = `No commits since ${day(signals.lastCommitAt)}; it may be abandoned or simply finished`;
     findings.push({ effect: 'caution', message, source: `${repoUrl}/commits` });
@@ -79,6 +78,10 @@ function judgeRepository(project: Project, signals: ProjectSignals, now: Date): 
     findings.push({ effect: 'note', message, source: `${repoUrl}/graphs/contributors` });
   }
   return findings;
+}
+
+export function isQuiet(lastCommitAt: string, now: Date): boolean {
+  return (now.getTime() - Date.parse(lastCommitAt)) / DAY_MS > QUIET_AFTER_DAYS;
 }
 
 function levelOf(findings: Finding[], hasSignals: boolean): Level {

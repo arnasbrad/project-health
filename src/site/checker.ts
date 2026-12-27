@@ -1,9 +1,12 @@
 import { Catalog, type Project } from '../catalog/catalog.ts';
-import { checkManifest } from '../check.ts';
+import { checkManifest, type CheckResult } from '../check.ts';
+import { lookUpRepository } from '../lookup/github.ts';
+import { guessRepository } from '../lookup/guess.ts';
 import { ManifestError } from '../manifests/types.ts';
 import type { Snapshot } from '../snapshots/store.ts';
 import { html, type Html } from './html.ts';
 import { renderResult } from './result.ts';
+import { lookupSection } from './unrecognised.ts';
 
 export interface CheckerData {
   projects: Project[];
@@ -29,12 +32,12 @@ const catalog = new Catalog(projects);
 
 element<HTMLFormElement>('checker').addEventListener('submit', (event) => {
   event.preventDefault();
-  show(check(manifest.value));
+  check(manifest.value);
 });
 
 element('example').addEventListener('click', () => {
   manifest.value = EXAMPLE;
-  show(check(EXAMPLE));
+  check(EXAMPLE);
 });
 
 element('filter').addEventListener('input', (event) => {
@@ -53,13 +56,28 @@ function filterDirectory(query: string): void {
   element('no-match').hidden = groups.some((group) => !group.hidden);
 }
 
-function check(text: string): Html {
+function check(text: string): void {
+  let checked: CheckResult;
   try {
-    return renderResult(checkManifest(text, catalog, snapshot, new Date()));
+    checked = checkManifest(text, catalog, snapshot, new Date());
   } catch (error) {
     if (!(error instanceof ManifestError)) throw error;
-    return html`<h2 tabindex="-1">We couldn’t read that file</h2><p>${error.message}</p>`;
+    show(html`<h2 tabindex="-1">We couldn’t read that file</h2><p>${error.message}</p>`);
+    return;
   }
+  show(renderResult(checked));
+  document.getElementById('look-up')?.addEventListener('click', (event) => {
+    void lookUp(checked.unrecognised, event.currentTarget as HTMLButtonElement);
+  });
+}
+
+async function lookUp(images: readonly string[], button: HTMLButtonElement): Promise<void> {
+  const section = button.closest('section')!;
+  button.disabled = true;
+  button.textContent = 'Looking them up…';
+  const repos = new Set(images.map(guessRepository).filter((repo) => repo !== null));
+  const lookups = await Promise.all([...repos].map(async (repo) => [repo, await lookUpRepository(repo)] as const));
+  section.innerHTML = lookupSection(images, new Map(lookups), new Date()).markup;
 }
 
 function show(content: Html): void {

@@ -3,6 +3,7 @@ import type { Level } from '../verdict/assess.ts';
 import { html, type Html } from './html.ts';
 import { alternativeList, findingList, LEVEL_LABEL } from './project-view.ts';
 import { trace } from './trace.ts';
+import { unrecognisedSection } from './unrecognised.ts';
 
 /** What someone sees after checking their file. Runs in the browser. */
 export function renderResult({ projects, unrecognised }: CheckResult): Html {
@@ -22,14 +23,7 @@ export function renderResult({ projects, unrecognised }: CheckResult): Html {
         </div>
       </article>`,
     )}
-    ${
-      unrecognised.length > 0 &&
-      html`<section class="unrecognised">
-        <h3>Not covered yet</h3>
-        <p>We don’t track these images, so this says nothing about their health.</p>
-        <ul>${unrecognised.map((image) => html`<li><code>${image}</code></li>`)}</ul>
-      </section>`
-    }`;
+    ${unrecognised.length > 0 && unrecognisedSection(unrecognised)}`;
 }
 
 function summary(levels: Level[]): string {

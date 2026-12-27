@@ -38,6 +38,11 @@ to projects. `signals` collects GitHub data, `snapshots` keeps it per day, and `
 judges it. `check.ts` joins these up. `report` prints the result in the terminal, and `site`
 builds static pages that run the same check in the browser, so pasted files are never uploaded.
 
+For images outside the catalogue, the website offers a `lookup`: it guesses the GitHub repository
+from the image name and asks GitHub, from the visitor's browser, whether it is archived or quiet.
+These are unreviewed guesses, so they get no verdict. GitHub allows 60 such requests an hour per
+network, and each image takes two.
+
 A GitHub workflow collects data every day and commits it. When a licence, README notice, chart
 or verdict changes, it opens an issue to review. Those are leads only: a verdict changes on its
 own when a repository is archived or goes quiet, and otherwise when someone edits the catalogue.
