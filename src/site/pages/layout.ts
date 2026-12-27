@@ -18,6 +18,11 @@ export function layout({ title, description, root, body }: Page): string {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${description}">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:site_name" content="${SITE_NAME}">
+<link rel="icon" href="${root}icon.svg" type="image/svg+xml">
+<link rel="preload" href="${root}archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}style.css">
 </head>
 <body>

@@ -21,6 +21,8 @@ export interface RepositorySignals {
   lastCommitAt: string;
   lastReleaseAt: string | null;
   commitsLastYear: number;
+  /** Commits in each of the last 24 months, oldest first. A month is a twelfth of a year, counted back from now. */
+  monthlyCommits: number[];
   /** Authorship of the most recent human commits from the last year. */
   recentCommits: { sampled: number; byTopAuthor: number };
   license: string | null;

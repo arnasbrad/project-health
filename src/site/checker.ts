@@ -43,11 +43,12 @@ element('filter').addEventListener('input', (event) => {
 
 function filterDirectory(query: string): void {
   const wanted = query.trim().toLowerCase();
-  const groups = [...document.querySelectorAll<HTMLElement>('.group')];
-  for (const group of groups) {
+  const groups = [...document.querySelectorAll<HTMLDetailsElement>('.group')];
+  for (const [index, group] of groups.entries()) {
     const entries = [...group.querySelectorAll('li')];
-    for (const entry of entries) entry.hidden = !entry.textContent!.toLowerCase().includes(wanted);
+    for (const entry of entries) entry.hidden = !entry.querySelector('a')!.textContent!.toLowerCase().includes(wanted);
     group.hidden = entries.every((entry) => entry.hidden);
+    group.open = wanted !== '' || index === 0;
   }
   element('no-match').hidden = groups.some((group) => !group.hidden);
 }

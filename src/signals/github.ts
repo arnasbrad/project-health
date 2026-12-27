@@ -3,8 +3,10 @@ import { DOCUMENT_FIELDS, toDocumentSignals, type DocumentsResponse } from './do
 import type { DocumentSignals, RepositorySignals } from './types.ts';
 
 const YEAR_MS = 365 * 24 * 60 * 60 * 1000;
+const MONTH_MS = YEAR_MS / 12;
+const MONTHS = Array.from({ length: 24 }, (_, index) => index);
 
-const QUERY = `query($owner: String!, $name: String!, $since: GitTimestamp!) {
+const buildQuery = (now: Date) => `query($owner: String!, $name: String!, $since: GitTimestamp!) {
   repository(owner: $owner, name: $name) {
     archivedAt
     stargazerCount
@@ -17,9 +19,16 @@ const QUERY = `query($owner: String!, $name: String!, $since: GitTimestamp!) {
         totalCount
         nodes { author { email name user { login } } }
       }
+      ${MONTHS.map((month) => monthField(month, now)).join('\n      ')}
     } } }
   }
 }`;
+
+function monthField(month: number, now: Date): string {
+  const end = now.getTime() - (MONTHS.length - 1 - month) * MONTH_MS;
+  const [since, until] = [end - MONTH_MS, end].map((time) => new Date(time).toISOString());
+  return `month${month}: history(since: "${since}", until: "${until}") { totalCount }`;
+}
 
 interface CommitAuthor {
   email: string | null;
@@ -33,14 +42,17 @@ export interface RepositoryResponse {
   licenseInfo: { spdxId: string | null } | null;
   releases: { nodes: { publishedAt: string | null }[] };
   defaultBranchRef: {
-    target: { committedDate: string; history: { totalCount: number; nodes: { author: CommitAuthor | null }[] } };
+    target: {
+      committedDate: string;
+      history: { totalCount: number; nodes: { author: CommitAuthor | null }[] };
+    } & Record<`month${number}`, { totalCount: number }>;
   } | null;
 }
 
 export async function fetchRepository(client: GitHubClient, repo: string, now: Date): Promise<RepositorySignals & DocumentSignals> {
   const [owner, name] = repo.split('/');
   const since = new Date(now.getTime() - YEAR_MS).toISOString();
-  const { repository } = await client.graphql<{ repository: (RepositoryResponse & DocumentsResponse) | null }>(QUERY, { owner, name, since });
+  const { repository } = await client.graphql<{ repository: (RepositoryResponse & DocumentsResponse) | null }>(buildQuery(now), { owner, name, since });
   if (!repository) throw new Error('Repository not found');
   return { ...toRepositorySignals(repository), ...toDocumentSignals(repository) };
 }
@@ -63,6 +75,7 @@ export function toRepositorySignals(repository: RepositoryResponse): RepositoryS
     lastCommitAt: head.committedDate,
     lastReleaseAt: repository.releases.nodes[0]?.publishedAt ?? null,
     commitsLastYear: head.history.totalCount,
+    monthlyCommits: MONTHS.map((month) => head[`month${month}`]?.totalCount ?? 0),
     recentCommits: { sampled: counts.reduce((sum, count) => sum + count, 0), byTopAuthor: Math.max(0, ...counts) },
     // GitHub reports NOASSERTION when it can't identify the licence.
     license: license === 'NOASSERTION' ? null : license,

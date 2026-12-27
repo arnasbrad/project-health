@@ -1,19 +1,25 @@
 import type { CheckResult } from '../check.ts';
 import type { Level } from '../verdict/assess.ts';
 import { html, type Html } from './html.ts';
-import { alternativeList, findingList, statusLine } from './verdict.ts';
+import { alternativeList, findingList, LEVEL_LABEL } from './project-view.ts';
+import { trace } from './trace.ts';
 
 /** What someone sees after checking their file. Runs in the browser. */
 export function renderResult({ projects, unrecognised }: CheckResult): Html {
   return html`
     <h2 tabindex="-1">${summary(projects.map(({ verdict }) => verdict.level))}</h2>
     ${projects.map(
-      ({ project, usedBy, verdict, alternatives }) => html`<article class="report ${verdict.level}">
-        <h3><a href="projects/${project.id}.html">${project.name}</a></h3>
-        ${statusLine(verdict.level)}
-        <p class="used">Used by ${usedBy.join(', ')}</p>
-        ${findingList(verdict.findings)}
-        ${verdict.level !== 'healthy' && alternatives.length > 0 && html`<h4>Alternatives</h4>${alternativeList(alternatives)}`}
+      ({ project, signals, usedBy, verdict, alternatives }) => html`<article class="report ${verdict.level}">
+        <header>
+          <h3><a href="projects/${project.id}.html">${project.name}</a></h3>
+          <p class="status ${verdict.level}">${LEVEL_LABEL[verdict.level]}</p>
+          <p class="quiet">Used by ${usedBy.join(', ')}</p>
+          ${signals && trace(signals.monthlyCommits)}
+        </header>
+        <div>
+          ${verdict.findings.length > 0 && findingList(verdict.findings)}
+          ${verdict.level !== 'healthy' && alternatives.length > 0 && html`<h4>What to move to</h4>${alternativeList(alternatives)}`}
+        </div>
       </article>`,
     )}
     ${

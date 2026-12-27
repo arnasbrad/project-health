@@ -9,6 +9,8 @@ import { notFoundPage } from './pages/not-found.ts';
 import { homePage } from './pages/home.ts';
 import { projectPage } from './pages/project.ts';
 
+const font = new URL(import.meta.resolve('@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2'));
+const fontLicense = new URL(import.meta.resolve('@fontsource-variable/archivo/LICENSE'));
 const output = new URL('../../dist/', import.meta.url);
 
 const catalog = await loadCatalog(new URL('../../data/catalog.json', import.meta.url));
@@ -27,10 +29,13 @@ await Promise.all([
   writeFile(new URL('index.html', output), homePage(reports, snapshot.collectedAt, checkerData)),
   ...reports.map((report) => {
     const { id } = report.project;
-    return writeFile(new URL(`projects/${id}.html`, output), projectPage(report, snapshot.signals[id], snapshot.collectedAt));
+    return writeFile(new URL(`projects/${id}.html`, output), projectPage(report, snapshot.collectedAt));
   }),
   writeFile(new URL('404.html', output), notFoundPage()),
   copyFile(new URL('style.css', import.meta.url), new URL('style.css', output)),
+  copyFile(new URL('icon.svg', import.meta.url), new URL('icon.svg', output)),
+  copyFile(font, new URL('archivo.woff2', output)),
+  copyFile(fontLicense, new URL('archivo-license.txt', output)),
   build({
     entryPoints: [fileURLToPath(new URL('checker.ts', import.meta.url))],
     outfile: fileURLToPath(new URL('checker.js', output)),

@@ -11,6 +11,7 @@ const active: ProjectSignals = {
   lastCommitAt: '2026-12-20T00:00:00Z',
   lastReleaseAt: null,
   commitsLastYear: 400,
+  monthlyCommits: [],
   recentCommits: { sampled: 90, byTopAuthor: 30 },
   license: 'MIT',
   stars: 10,

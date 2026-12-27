@@ -8,7 +8,7 @@ export function notFoundPage(): string {
     description: 'This page does not exist.',
     root: '/',
     body: html`
-<main>
+<main class="wrap">
   <h1>Page not found</h1>
   <p>We may not track that project yet. <a href="/">See all projects</a></p>
 </main>`,

@@ -2,6 +2,7 @@ import type { Alternative, Catalog, Project } from './catalog/catalog.ts';
 import { imageRepository } from './images/reference.ts';
 import { readManifest } from './manifests/index.ts';
 import type { ChartUse } from './manifests/types.ts';
+import type { ProjectSignals } from './signals/types.ts';
 import type { Snapshot } from './snapshots/store.ts';
 import { assess, type Level, type Verdict } from './verdict/assess.ts';
 
@@ -12,6 +13,8 @@ export interface AlternativeReport extends Alternative {
 
 export interface ProjectReport {
   project: Project;
+  /** Missing until data has been collected for a new project. */
+  signals?: ProjectSignals;
   verdict: Verdict;
   alternatives: AlternativeReport[];
 }
@@ -39,7 +42,8 @@ export function reportProject(
     const known = alternative.projectId ? catalog.findById(alternative.projectId) : undefined;
     return known ? { ...alternative, level: assess(known, snapshot.signals[known.id], now).level } : alternative;
   });
-  return { project, verdict: assess(project, snapshot.signals[project.id], now, chartsUsed), alternatives };
+  const signals = snapshot.signals[project.id];
+  return { project, ...(signals && { signals }), verdict: assess(project, signals, now, chartsUsed), alternatives };
 }
 
 export function checkManifest(text: string, catalog: Catalog, snapshot: Snapshot, now: Date): CheckResult {
