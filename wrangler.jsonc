@@ -1,0 +1,9 @@
+{
+  // Publishes the static site built by `pnpm site`; the name must match the Cloudflare project.
+  "name": "project-health",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
