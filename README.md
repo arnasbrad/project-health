@@ -25,7 +25,7 @@ values and overlays. `check` exits 1 if any project is dead, and 2 if it couldn'
 | Verdict | Meaning |
 |---|---|
 | Dead | The repository is archived, or its maintainers say it is discontinued |
-| Caution | The licence is restrictive, work has moved elsewhere, the Helm chart is deprecated, or there were fewer than five commits in the past year |
+| Caution | The licence is restrictive, the maintainers are only doing upkeep, work has moved elsewhere, the Helm chart is deprecated, or there were fewer than five commits in the past year |
 | Healthy | Nothing above applies |
 | Unknown | No data has been collected yet |
 

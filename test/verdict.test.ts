@@ -71,6 +71,7 @@ test('a small commit sample says nothing about authorship', () => {
 
 test('curated notices set the verdict', () => {
   assert.equal(assess(withNotice('discontinued'), active, NOW).level, 'dead');
+  assert.equal(assess(withNotice('limited-maintenance'), active, NOW).level, 'caution');
   assert.equal(assess(withNotice('restrictive-license'), active, NOW).level, 'caution');
   assert.equal(assess(withNotice('license-note'), active, NOW).level, 'healthy');
 });

@@ -27,6 +27,7 @@ const MIN_COMMIT_SAMPLE = 20;
 
 const NOTICE_EFFECT: Record<Notice['kind'], Finding['effect']> = {
   discontinued: 'dead',
+  'limited-maintenance': 'caution',
   moved: 'caution',
   'restrictive-license': 'caution',
   'license-note': 'note',

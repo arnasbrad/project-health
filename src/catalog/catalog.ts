@@ -1,7 +1,7 @@
 /** A fact GitHub data can't show, always backed by a source. */
 export interface Notice {
   /** "moved" means work continues elsewhere, so an archived repository isn't the end. */
-  kind: 'discontinued' | 'moved' | 'restrictive-license' | 'license-note';
+  kind: 'discontinued' | 'limited-maintenance' | 'moved' | 'restrictive-license' | 'license-note';
   summary: string;
   source: string;
 }
