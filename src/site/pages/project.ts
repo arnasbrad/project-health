@@ -3,6 +3,7 @@ import type { Chart } from '../../catalog/catalog.ts';
 import type { ProjectSignals } from '../../signals/types.ts';
 import { html, type Html } from '../html.ts';
 import { alternativeList, findingList, LEVEL_LABEL } from '../project-view.ts';
+import { reportMistakeUrl } from '../repository.ts';
 import { trace } from '../trace.ts';
 import { formatDate, layout, SITE_NAME } from './layout.ts';
 
@@ -41,6 +42,7 @@ export function projectPage({ project, signals, verdict, alternatives }: Project
     <h2>Images we recognise</h2>
     <ul class="images">${project.images.map((image) => html`<li><code>${image}</code></li>`)}</ul>
     <p class="quiet">From <a href="https://github.com/${project.repo}">${project.repo}</a> on GitHub, checked ${formatDate(collectedAt)}</p>
+    <p class="report-mistake">Something wrong here? <a href="${reportMistakeUrl(project.name)}">Report a mistake</a></p>
   </aside>
 </main>`,
   });

@@ -3,8 +3,7 @@ import type { Lookup } from '../lookup/github.ts';
 import { guessRepository } from '../lookup/guess.ts';
 import { isQuiet } from '../verdict/assess.ts';
 import { html, type Html } from './html.ts';
-
-const NEW_ISSUE = 'https://github.com/arnasbrad/project-health/issues/new';
+import { suggestProjectUrl } from './repository.ts';
 
 /** Images outside the catalogue, with an offer to look up those we can guess a repository for. */
 export function unrecognisedSection(images: readonly string[]): Html {
@@ -38,8 +37,7 @@ export function lookupSection(images: readonly string[], lookups: ReadonlyMap<st
 function suggestLink(image: string): Html | false {
   if (guessRepository(image) === null) return false;
   const name = imageRepository(image)!;
-  const query = new URLSearchParams({ template: 'project.yml', title: `Track ${name}`, image: name });
-  return html`<a class="suggest" href="${NEW_ISSUE}?${query.toString()}" aria-label="Suggest ${name}">Suggest this project</a>`;
+  return html`<a class="suggest" href="${suggestProjectUrl(name)}" aria-label="Suggest ${name}">Suggest this project</a>`;
 }
 
 function describe(lookup: Lookup | undefined, now: Date): Html {

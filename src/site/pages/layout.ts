@@ -1,4 +1,5 @@
 import { html, type Html } from '../html.ts';
+import { REPOSITORY_URL } from '../repository.ts';
 
 export const SITE_NAME = 'Is this project dying?';
 
@@ -27,6 +28,7 @@ export function layout({ title, description, root, body }: Page): string {
 </head>
 <body>
 ${body}
+<footer><div class="wrap"><p>Free and open source. <a href="${REPOSITORY_URL}">See the code on GitHub</a></p></div></footer>
 </body>
 </html>
 `.markup;

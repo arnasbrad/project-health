@@ -122,6 +122,9 @@ dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .5re
 dt { color: var(--muted); }
 dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 
+.report-mistake { margin-top: 1rem; }
+footer { padding-block: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); }
+
 @media (max-width: 48rem) {
   .report, .columns, .row { grid-template-columns: minmax(0, 1fr); }
   .row .trace { max-width: 22rem; }

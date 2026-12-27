@@ -1,0 +1,21 @@
+name: Report a mistake
+description: Tell us when the site has something wrong about a project
+title: 'Mistake: '
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we confirm it?
+      description: For example a link to an announcement, release or licence. If you maintain the project, say so here.
