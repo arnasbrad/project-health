@@ -4,12 +4,14 @@
   "private": true,
   "description": "Finds dying, abandoned and relicensed open source projects in your deployment files",
   "type": "module",
+  "packageManager": "pnpm@10.33.0",
   "engines": {
     "node": ">=22.18"
   },
   "scripts": {
     "check": "node src/cli.ts check",
     "collect": "node src/cli.ts collect",
+    "changes": "node src/cli.ts changes",
     "site": "node src/site/build.ts",
     "typecheck": "tsc",
     "test": "node --test \"test/*.test.ts\""

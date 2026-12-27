@@ -27,7 +27,7 @@ test('keeps going when one project fails', async () => {
   const projects = ['a', 'b', 'c'].map((id) => ({ id, name: id, repo: `x/${id}`, images: [] }));
   const { signals, failures } = await collectSignals(projects, async ({ id }) => {
     if (id === 'b') throw new Error('boom');
-    return { ...toRepositorySignals(repository('ann')), charts: {} };
+    return { ...toRepositorySignals(repository('ann')), licenseFingerprint: null, shutdownNotice: null, charts: {} };
   });
   assert.deepEqual(Object.keys(signals).sort(), ['a', 'c']);
   assert.deepEqual(failures, [{ projectId: 'b', reason: 'boom' }]);

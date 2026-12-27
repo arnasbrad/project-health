@@ -23,10 +23,15 @@ export class SnapshotStore {
   }
 
   async latest(): Promise<Snapshot | null> {
+    return (await this.newest(1))[0] ?? null;
+  }
+
+  /** The most recent snapshots, newest first. */
+  async newest(count: number): Promise<Snapshot[]> {
     const directory = await this.#ensureDirectory();
     const files = (await readdir(directory)).filter((file) => /^\d{4}-\d{2}-\d{2}\.json$/.test(file));
-    const newest = files.sort().at(-1);
-    return newest ? (JSON.parse(await readFile(new URL(newest, directory), 'utf8')) as Snapshot) : null;
+    const newest = files.sort().reverse().slice(0, count);
+    return Promise.all(newest.map(async (file) => JSON.parse(await readFile(new URL(file, directory), 'utf8')) as Snapshot));
   }
 
   async #ensureDirectory(): Promise<URL> {

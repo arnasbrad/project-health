@@ -13,6 +13,7 @@ pnpm check compose.yml                              # Docker Compose
 helm template ./chart | pnpm check -                # Helm
 kustomize build ./overlay | pnpm check -            # Kustomize
 GITHUB_TOKEN=$(gh auth token) pnpm collect          # save today's data
+pnpm changes                                        # what changed since the last snapshot
 pnpm site                                           # build the website into dist/
 ```
 
@@ -36,6 +37,10 @@ Commits coming mostly from one person are noted but don't change the verdict.
 to projects. `signals` collects GitHub data, `snapshots` keeps it per day, and `verdict`
 judges it. `check.ts` joins these up. `report` prints the result in the terminal, and `site`
 builds static pages that run the same check in the browser, so pasted files are never uploaded.
+
+A GitHub workflow collects data every day and commits it. When a licence, README notice, chart
+or verdict changes, it opens an issue to review. Those are leads only: a verdict changes on its
+own when a repository is archived or goes quiet, and otherwise when someone edits the catalogue.
 
 - **New file format:** add a `ManifestReader` in `src/manifests`.
 - **New project:** add an entry to `data/catalog.json`. Notices need a source, ideally the

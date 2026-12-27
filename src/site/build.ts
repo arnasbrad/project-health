@@ -5,6 +5,7 @@ import { loadCatalog } from '../catalog/load.ts';
 import { reportProject } from '../check.ts';
 import { SnapshotStore } from '../snapshots/store.ts';
 import type { CheckerData } from './checker.ts';
+import { notFoundPage } from './pages/not-found.ts';
 import { homePage } from './pages/home.ts';
 import { projectPage } from './pages/project.ts';
 
@@ -28,6 +29,7 @@ await Promise.all([
     const { id } = report.project;
     return writeFile(new URL(`projects/${id}.html`, output), projectPage(report, snapshot.signals[id], snapshot.collectedAt));
   }),
+  writeFile(new URL('404.html', output), notFoundPage()),
   copyFile(new URL('style.css', import.meta.url), new URL('style.css', output)),
   build({
     entryPoints: [fileURLToPath(new URL('checker.ts', import.meta.url))],

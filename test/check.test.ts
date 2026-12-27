@@ -13,6 +13,8 @@ const healthy: ProjectSignals = {
   recentCommits: { sampled: 0, byTopAuthor: 0 },
   license: null,
   stars: 0,
+  licenseFingerprint: null,
+  shutdownNotice: null,
   charts: {},
 };
 const project = (id: string, extra: Partial<Project> = {}): Project => ({

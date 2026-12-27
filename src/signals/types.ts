@@ -1,5 +1,5 @@
 /** What we observed about a project at one point in time. */
-export interface ProjectSignals extends RepositorySignals {
+export interface ProjectSignals extends RepositorySignals, DocumentSignals {
   /** Keyed by chart name. */
   charts: Record<string, ChartSignals>;
 }
@@ -7,6 +7,13 @@ export interface ProjectSignals extends RepositorySignals {
 export interface ChartSignals {
   latestVersion: string;
   deprecated: boolean;
+}
+
+export interface DocumentSignals {
+  /** Changes when the licence terms do, but not for a new year or release. */
+  licenseFingerprint: string | null;
+  /** A README line that may announce the end of the project; needs a person to confirm. */
+  shutdownNotice: string | null;
 }
 
 export interface RepositorySignals {

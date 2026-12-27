@@ -14,6 +14,8 @@ const active: ProjectSignals = {
   recentCommits: { sampled: 90, byTopAuthor: 30 },
   license: 'MIT',
   stars: 10,
+  licenseFingerprint: null,
+  shutdownNotice: null,
   charts: {},
 };
 const withNotice = (kind: Notice['kind']): Project => ({

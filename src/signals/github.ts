@@ -1,7 +1,6 @@
+import type { GitHubClient } from './github-client.ts';
 import type { RepositorySignals } from './types.ts';
 
-const ENDPOINT = 'https://api.github.com/graphql';
-const TIMEOUT_MS = 20_000;
 const YEAR_MS = 365 * 24 * 60 * 60 * 1000;
 
 const QUERY = `query($owner: String!, $name: String!, $since: GitTimestamp!) {
@@ -36,24 +35,12 @@ export interface RepositoryResponse {
   } | null;
 }
 
-export async function fetchRepository(repo: string, token: string, now: Date): Promise<RepositorySignals> {
+export async function fetchRepository(client: GitHubClient, repo: string, now: Date): Promise<RepositorySignals> {
   const [owner, name] = repo.split('/');
   const since = new Date(now.getTime() - YEAR_MS).toISOString();
-  const response = await fetch(ENDPOINT, {
-    method: 'POST',
-    headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json', 'user-agent': 'project-health' },
-    body: JSON.stringify({ query: QUERY, variables: { owner, name, since } }),
-    signal: AbortSignal.timeout(TIMEOUT_MS),
-  });
-  if (!response.ok) throw new Error(`GitHub returned HTTP ${response.status}`);
-
-  const body = (await response.json()) as {
-    data?: { repository: RepositoryResponse | null };
-    errors?: { message: string }[];
-  };
-  if (body.errors?.[0]) throw new Error(body.errors[0].message);
-  if (!body.data?.repository) throw new Error('Repository not found');
-  return toRepositorySignals(body.data.repository);
+  const { repository } = await client.graphql<{ repository: RepositoryResponse | null }>(QUERY, { owner, name, since });
+  if (!repository) throw new Error('Repository not found');
+  return toRepositorySignals(repository);
 }
 
 export function toRepositorySignals(repository: RepositoryResponse): RepositorySignals {

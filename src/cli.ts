@@ -1,7 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { text } from 'node:stream/consumers';
 import { loadCatalog } from './catalog/load.ts';
+import { compareSnapshots } from './changes/compare.ts';
 import { checkManifest } from './check.ts';
+import { renderChanges } from './report/changes.ts';
 import { renderText } from './report/text.ts';
 import { collectSignals } from './signals/collect.ts';
 import { createSignalFetcher } from './signals/project.ts';
@@ -9,7 +11,8 @@ import { SnapshotStore } from './snapshots/store.ts';
 
 const USAGE = `Usage:
   check <file>   Check a Compose file or Kubernetes manifest ("-" reads stdin)
-  collect        Save today's GitHub data for every project (needs GITHUB_TOKEN)`;
+  collect        Save today's GitHub data for every project (needs GITHUB_TOKEN)
+  changes        List what changed between the last two snapshots, as Markdown`;
 
 const catalogPath = new URL('../data/catalog.json', import.meta.url);
 const snapshots = new SnapshotStore(new URL('../data/snapshots/', import.meta.url));
@@ -41,9 +44,19 @@ async function collect(): Promise<number> {
   return failures.length > 0 ? 1 : 0;
 }
 
+/** Prints nothing when there is nothing to review. */
+async function changes(): Promise<number> {
+  const [after, before] = await snapshots.newest(2);
+  if (!after || !before) return 0;
+  const found = compareSnapshots(await loadCatalog(catalogPath), before, after);
+  if (found.length > 0) console.log(renderChanges(found));
+  return 0;
+}
+
 async function main([command, argument]: string[]): Promise<number> {
   if (command === 'check' && argument) return check(argument);
   if (command === 'collect') return collect();
+  if (command === 'changes') return changes();
   console.error(USAGE);
   return 2;
 }

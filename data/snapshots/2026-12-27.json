@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T14:45:55.144Z",
+  "collectedAt": "2026-12-27T14:54:50.509Z",
   "signals": {
     "adguard-home": {
       "archivedAt": null,
@@ -11,7 +11,9 @@
         "byTopAuthor": 28
       },
       "license": "GPL-3.0",
-      "stars": 39588,
+      "stars": 39587,
+      "licenseFingerprint": "216d554ec3702d2d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "adminer": {
@@ -25,6 +27,8 @@
       },
       "license": null,
       "stars": 8006,
+      "licenseFingerprint": "a5da02a7b97951c7",
+      "shutdownNotice": null,
       "charts": {}
     },
     "airflow": {
@@ -38,6 +42,8 @@
       },
       "license": "Apache-2.0",
       "stars": 48096,
+      "licenseFingerprint": "977dedd7b94cd28f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "alertmanager": {
@@ -51,6 +57,8 @@
       },
       "license": "Apache-2.0",
       "stars": 8769,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "argocd": {
@@ -64,6 +72,8 @@
       },
       "license": "Apache-2.0",
       "stars": 24940,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "audiobookshelf": {
@@ -77,6 +87,8 @@
       },
       "license": "GPL-3.0",
       "stars": 15476,
+      "licenseFingerprint": "8b3283c546fd1bf6",
+      "shutdownNotice": null,
       "charts": {}
     },
     "authelia": {
@@ -90,6 +102,8 @@
       },
       "license": "Apache-2.0",
       "stars": 30026,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "authentik": {
@@ -103,6 +117,8 @@
       },
       "license": null,
       "stars": 26789,
+      "licenseFingerprint": "610fd3ad9b55d979",
+      "shutdownNotice": null,
       "charts": {}
     },
     "baserow": {
@@ -116,6 +132,8 @@
       },
       "license": null,
       "stars": 6609,
+      "licenseFingerprint": "6af8fb292bdebf8b",
+      "shutdownNotice": null,
       "charts": {}
     },
     "bookstack": {
@@ -129,6 +147,8 @@
       },
       "license": "MIT",
       "stars": 19191,
+      "licenseFingerprint": "4aabd22e06665538",
+      "shutdownNotice": null,
       "charts": {}
     },
     "caddy": {
@@ -141,7 +161,9 @@
         "byTopAuthor": 29
       },
       "license": "Apache-2.0",
-      "stars": 80514,
+      "stars": 80515,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "cadvisor": {
@@ -155,6 +177,8 @@
       },
       "license": null,
       "stars": 19623,
+      "licenseFingerprint": "e53581c144737a5b",
+      "shutdownNotice": null,
       "charts": {}
     },
     "cassandra": {
@@ -168,6 +192,8 @@
       },
       "license": "Apache-2.0",
       "stars": 10208,
+      "licenseFingerprint": "e0bd18a7f33eb12f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "cert-manager": {
@@ -181,19 +207,23 @@
       },
       "license": "Apache-2.0",
       "stars": 14227,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "clickhouse": {
       "archivedAt": null,
       "lastCommitAt": "2026-12-27T14:05:13Z",
       "lastReleaseAt": "2026-12-27T08:08:58Z",
-      "commitsLastYear": 158426,
+      "commitsLastYear": 158425,
       "recentCommits": {
         "sampled": 100,
         "byTopAuthor": 72
       },
       "license": "Apache-2.0",
       "stars": 51792,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "cockroachdb": {
@@ -207,6 +237,8 @@
       },
       "license": null,
       "stars": 32752,
+      "licenseFingerprint": "4511ceb71edbaba8",
+      "shutdownNotice": null,
       "charts": {}
     },
     "consul": {
@@ -220,6 +252,8 @@
       },
       "license": null,
       "stars": 30163,
+      "licenseFingerprint": "52f3231fcccfe503",
+      "shutdownNotice": null,
       "charts": {}
     },
     "couchdb": {
@@ -233,6 +267,8 @@
       },
       "license": "Apache-2.0",
       "stars": 7033,
+      "licenseFingerprint": "954d9a2a76cdca0e",
+      "shutdownNotice": null,
       "charts": {}
     },
     "dashy": {
@@ -246,6 +282,8 @@
       },
       "license": "MIT",
       "stars": 27303,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "dify": {
@@ -258,7 +296,9 @@
         "byTopAuthor": 56
       },
       "license": null,
-      "stars": 163807,
+      "stars": 163808,
+      "licenseFingerprint": "bbed2f0e45161821",
+      "shutdownNotice": null,
       "charts": {}
     },
     "directus": {
@@ -272,6 +312,8 @@
       },
       "license": null,
       "stars": 39553,
+      "licenseFingerprint": "46d55dd1e43bd33f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "distribution": {
@@ -285,6 +327,8 @@
       },
       "license": "Apache-2.0",
       "stars": 10748,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "dozzle": {
@@ -298,6 +342,8 @@
       },
       "license": "MIT",
       "stars": 15234,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "dragonfly": {
@@ -311,19 +357,23 @@
       },
       "license": null,
       "stars": 32108,
+      "licenseFingerprint": "6dca21df89d9c283",
+      "shutdownNotice": null,
       "charts": {}
     },
     "elasticsearch": {
       "archivedAt": null,
       "lastCommitAt": "2026-12-27T09:55:08Z",
       "lastReleaseAt": "2026-12-22T12:57:13Z",
-      "commitsLastYear": 16585,
+      "commitsLastYear": 16584,
       "recentCommits": {
         "sampled": 93,
         "byTopAuthor": 21
       },
       "license": null,
       "stars": 79671,
+      "licenseFingerprint": "06113cd09655f52a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "envoy": {
@@ -337,6 +387,8 @@
       },
       "license": "Apache-2.0",
       "stars": 29473,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "external-dns": {
@@ -350,6 +402,8 @@
       },
       "license": "Apache-2.0",
       "stars": 9193,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "ferretdb": {
@@ -363,6 +417,8 @@
       },
       "license": "Apache-2.0",
       "stars": 11120,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "filebrowser": {
@@ -376,6 +432,8 @@
       },
       "license": "Apache-2.0",
       "stars": 35795,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": "> **File Browser is archived on 2026-09-01**. The last planned release has already shipped. There will be no further releases, bug fixes, or security fixes.",
       "charts": {}
     },
     "freshrss": {
@@ -389,6 +447,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 16896,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "frigate": {
@@ -402,6 +462,8 @@
       },
       "license": "MIT",
       "stars": 38989,
+      "licenseFingerprint": "fccd1ad2039889b2",
+      "shutdownNotice": null,
       "charts": {}
     },
     "garage": {
@@ -415,6 +477,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 5090,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "ghost": {
@@ -428,6 +492,8 @@
       },
       "license": "MIT",
       "stars": 56105,
+      "licenseFingerprint": "c88be70b74c4e4c4",
+      "shutdownNotice": null,
       "charts": {}
     },
     "gitea": {
@@ -441,6 +507,8 @@
       },
       "license": "MIT",
       "stars": 59877,
+      "licenseFingerprint": "a3986bd3ebfddc3d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "grafana": {
@@ -454,6 +522,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 78604,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {
         "grafana": {
           "latestVersion": "10.5.15",
@@ -472,6 +542,8 @@
       },
       "license": "Apache-2.0",
       "stars": 1762,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": "> Grafana Agent has reached End-of-Life (EOL) on November 1, 2025.",
       "charts": {}
     },
     "grafana-alloy": {
@@ -485,6 +557,8 @@
       },
       "license": "Apache-2.0",
       "stars": 3806,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "haproxy": {
@@ -498,6 +572,8 @@
       },
       "license": null,
       "stars": 7088,
+      "licenseFingerprint": "5cf9bc7fbfaf26fa",
+      "shutdownNotice": null,
       "charts": {}
     },
     "harbor": {
@@ -511,6 +587,8 @@
       },
       "license": "Apache-2.0",
       "stars": 30282,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "heimdall": {
@@ -524,6 +602,8 @@
       },
       "license": "MIT",
       "stars": 9451,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "home-assistant": {
@@ -536,7 +616,9 @@
         "byTopAuthor": 6
       },
       "license": "Apache-2.0",
-      "stars": 93340,
+      "stars": 93341,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "homepage": {
@@ -550,6 +632,8 @@
       },
       "license": "GPL-3.0",
       "stars": 34272,
+      "licenseFingerprint": "216d554ec3702d2d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "immich": {
@@ -563,6 +647,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 124410,
+      "licenseFingerprint": "bb3f23195a9d8532",
+      "shutdownNotice": null,
       "charts": {}
     },
     "influxdb": {
@@ -576,6 +662,8 @@
       },
       "license": "Apache-2.0",
       "stars": 31915,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "ingress-nginx": {
@@ -589,19 +677,23 @@
       },
       "license": "Apache-2.0",
       "stars": 19410,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": "# Ingress NGINX Retirement",
       "charts": {}
     },
     "jaeger": {
       "archivedAt": null,
       "lastCommitAt": "2026-12-27T14:34:30Z",
       "lastReleaseAt": "2026-11-05T06:31:29Z",
-      "commitsLastYear": 1279,
+      "commitsLastYear": 1278,
       "recentCommits": {
         "sampled": 26,
         "byTopAuthor": 3
       },
       "license": "Apache-2.0",
       "stars": 23594,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "jellyfin": {
@@ -614,7 +706,9 @@
         "byTopAuthor": 49
       },
       "license": "GPL-2.0",
-      "stars": 60982,
+      "stars": 60981,
+      "licenseFingerprint": "36025390a46442a1",
+      "shutdownNotice": null,
       "charts": {}
     },
     "jenkins": {
@@ -628,6 +722,8 @@
       },
       "license": "MIT",
       "stars": 26868,
+      "licenseFingerprint": "42daeb297522a234",
+      "shutdownNotice": null,
       "charts": {}
     },
     "kafka": {
@@ -641,6 +737,8 @@
       },
       "license": "Apache-2.0",
       "stars": 34558,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "kaniko": {
@@ -654,6 +752,8 @@
       },
       "license": "Apache-2.0",
       "stars": 15739,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": "# 🧊 This project is archived and no longer developed or maintained. 🧊",
       "charts": {}
     },
     "keycloak": {
@@ -666,7 +766,9 @@
         "byTopAuthor": 11
       },
       "license": "Apache-2.0",
-      "stars": 38767,
+      "stars": 38768,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "kong": {
@@ -680,6 +782,8 @@
       },
       "license": "Apache-2.0",
       "stars": 44561,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "kube-state-metrics": {
@@ -693,6 +797,8 @@
       },
       "license": "Apache-2.0",
       "stars": 6255,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "kubernetes-dashboard": {
@@ -706,6 +812,8 @@
       },
       "license": "Apache-2.0",
       "stars": 15386,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": "**This project is now archived and no longer maintained due to lack of active maintainers and contributors.**",
       "charts": {}
     },
     "localai": {
@@ -719,6 +827,8 @@
       },
       "license": "MIT",
       "stars": 51171,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "localstack": {
@@ -732,6 +842,8 @@
       },
       "license": null,
       "stars": 65073,
+      "licenseFingerprint": "a47b528194eb56fa",
+      "shutdownNotice": "> To provide a more reliable and streamlined experience, we are consolidating our development into a single, unified image. As part of this transition, this repository is now **archived and read-only**.",
       "charts": {}
     },
     "loki": {
@@ -745,6 +857,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 29694,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {
         "loki-stack": {
           "latestVersion": "2.10.3",
@@ -767,6 +881,8 @@
       },
       "license": "Apache-2.0",
       "stars": 8122,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "mailhog": {
@@ -780,6 +896,8 @@
       },
       "license": "MIT",
       "stars": 16225,
+      "licenseFingerprint": "4aabd22e06665538",
+      "shutdownNotice": null,
       "charts": {}
     },
     "mailpit": {
@@ -793,6 +911,8 @@
       },
       "license": "MIT",
       "stars": 11297,
+      "licenseFingerprint": "57db5b03f42b9e57",
+      "shutdownNotice": "Mailpit was originally **inspired** by MailHog which is [no longer maintained](https://github.com/mailhog/MailHog/issues/442#issuecomment-1493415258) and hasn't seen active development or security updates for a few years now.",
       "charts": {}
     },
     "mariadb": {
@@ -806,6 +926,8 @@
       },
       "license": "GPL-2.0",
       "stars": 8872,
+      "licenseFingerprint": "1288985acfb8652f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "matomo": {
@@ -819,6 +941,8 @@
       },
       "license": "GPL-3.0",
       "stars": 22131,
+      "licenseFingerprint": "41975f0c8346d1a3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "mattermost": {
@@ -832,6 +956,8 @@
       },
       "license": null,
       "stars": 39971,
+      "licenseFingerprint": "669545b5e12853f6",
+      "shutdownNotice": null,
       "charts": {}
     },
     "meilisearch": {
@@ -845,6 +971,8 @@
       },
       "license": null,
       "stars": 60338,
+      "licenseFingerprint": "51b2a4d85ef4d284",
+      "shutdownNotice": null,
       "charts": {}
     },
     "memcached": {
@@ -858,6 +986,8 @@
       },
       "license": "BSD-3-Clause",
       "stars": 14337,
+      "licenseFingerprint": "2de42f83893fe701",
+      "shutdownNotice": null,
       "charts": {}
     },
     "metabase": {
@@ -871,6 +1001,8 @@
       },
       "license": null,
       "stars": 51142,
+      "licenseFingerprint": "d8d9355a62f1d6d3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "metrics-server": {
@@ -884,6 +1016,8 @@
       },
       "license": "Apache-2.0",
       "stars": 6818,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "milvus": {
@@ -897,6 +1031,8 @@
       },
       "license": "Apache-2.0",
       "stars": 46958,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "miniflux": {
@@ -910,6 +1046,8 @@
       },
       "license": "Apache-2.0",
       "stars": 10088,
+      "licenseFingerprint": "0560dca3074851ba",
+      "shutdownNotice": null,
       "charts": {}
     },
     "minio": {
@@ -923,6 +1061,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 61283,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": "> **THIS REPOSITORY IS NO LONGER MAINTAINED.**",
       "charts": {}
     },
     "mongodb": {
@@ -936,6 +1076,8 @@
       },
       "license": null,
       "stars": 28862,
+      "licenseFingerprint": "64d1646142f32921",
+      "shutdownNotice": null,
       "charts": {}
     },
     "mosquitto": {
@@ -949,6 +1091,8 @@
       },
       "license": null,
       "stars": 11603,
+      "licenseFingerprint": "fcc69e3cccc3d509",
+      "shutdownNotice": null,
       "charts": {}
     },
     "mysql": {
@@ -962,6 +1106,8 @@
       },
       "license": null,
       "stars": 12562,
+      "licenseFingerprint": "c709972c47e7a0e0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "n8n": {
@@ -974,7 +1120,9 @@
         "byTopAuthor": 5
       },
       "license": null,
-      "stars": 215721,
+      "stars": 215723,
+      "licenseFingerprint": "8617e9d0b9dd665d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nats": {
@@ -988,6 +1136,8 @@
       },
       "license": "Apache-2.0",
       "stars": 21450,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "navidrome": {
@@ -1001,6 +1151,8 @@
       },
       "license": "GPL-3.0",
       "stars": 25586,
+      "licenseFingerprint": "6f269b8882a53ed8",
+      "shutdownNotice": null,
       "charts": {}
     },
     "neo4j": {
@@ -1014,6 +1166,8 @@
       },
       "license": "GPL-3.0",
       "stars": 17639,
+      "licenseFingerprint": "216d554ec3702d2d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "netdata": {
@@ -1027,6 +1181,8 @@
       },
       "license": "GPL-3.0",
       "stars": 82056,
+      "licenseFingerprint": "36d92845bba70953",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nextcloud": {
@@ -1040,6 +1196,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 38056,
+      "licenseFingerprint": "8cd23b5acc61cf19",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nexus": {
@@ -1053,6 +1211,8 @@
       },
       "license": "EPL-1.0",
       "stars": 2730,
+      "licenseFingerprint": "6798cf9b5c34dd40",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nginx": {
@@ -1066,6 +1226,8 @@
       },
       "license": "BSD-2-Clause",
       "stars": 34700,
+      "licenseFingerprint": "a9305305f936617d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nginx-proxy-manager": {
@@ -1079,6 +1241,8 @@
       },
       "license": "MIT",
       "stars": 35109,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nocodb": {
@@ -1092,6 +1256,8 @@
       },
       "license": null,
       "stars": 65857,
+      "licenseFingerprint": "d1c7d1796f2fddde",
+      "shutdownNotice": null,
       "charts": {}
     },
     "node-exporter": {
@@ -1105,6 +1271,8 @@
       },
       "license": "Apache-2.0",
       "stars": 14077,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "node-red": {
@@ -1118,6 +1286,8 @@
       },
       "license": "Apache-2.0",
       "stars": 24035,
+      "licenseFingerprint": "0560dca3074851ba",
+      "shutdownNotice": null,
       "charts": {}
     },
     "nomad": {
@@ -1131,6 +1301,8 @@
       },
       "license": null,
       "stars": 17190,
+      "licenseFingerprint": "52f3231fcccfe503",
+      "shutdownNotice": null,
       "charts": {}
     },
     "ollama": {
@@ -1143,7 +1315,9 @@
         "byTopAuthor": 57
       },
       "license": "MIT",
-      "stars": 191590,
+      "stars": 191592,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "open-webui": {
@@ -1156,7 +1330,9 @@
         "byTopAuthor": 52
       },
       "license": null,
-      "stars": 162232,
+      "stars": 162231,
+      "licenseFingerprint": "10d374c490555014",
+      "shutdownNotice": null,
       "charts": {}
     },
     "openbao": {
@@ -1170,6 +1346,8 @@
       },
       "license": "MPL-2.0",
       "stars": 9858,
+      "licenseFingerprint": "6a950fcedf5002b2",
+      "shutdownNotice": null,
       "charts": {}
     },
     "opensearch": {
@@ -1183,6 +1361,8 @@
       },
       "license": "Apache-2.0",
       "stars": 14193,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "outline": {
@@ -1196,6 +1376,8 @@
       },
       "license": null,
       "stars": 41702,
+      "licenseFingerprint": "1f264ccf3e0882fb",
+      "shutdownNotice": null,
       "charts": {}
     },
     "overseerr": {
@@ -1209,6 +1391,8 @@
       },
       "license": "MIT",
       "stars": 4943,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": "> **⚠️ Overseerr is being superseded by [Seerr](https://github.com/seerr-team/seerr)**, a unified project merging Overseerr and Jellyseerr. This repository will no longer receive new features or major updates. We recommend migrating to Seerr for continued support and development. See the [Seerr migration guide](https://docs.seerr.dev/migration-guide) for details.",
       "charts": {}
     },
     "paperless-ngx": {
@@ -1221,7 +1405,9 @@
         "byTopAuthor": 51
       },
       "license": "GPL-3.0",
-      "stars": 49868,
+      "stars": 49873,
+      "licenseFingerprint": "41975f0c8346d1a3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "pgadmin": {
@@ -1235,6 +1421,8 @@
       },
       "license": null,
       "stars": 3985,
+      "licenseFingerprint": "ec1e144a75899228",
+      "shutdownNotice": null,
       "charts": {}
     },
     "photoprism": {
@@ -1248,6 +1436,8 @@
       },
       "license": null,
       "stars": 40583,
+      "licenseFingerprint": "8931fc48deacc881",
+      "shutdownNotice": null,
       "charts": {}
     },
     "phpmyadmin": {
@@ -1261,6 +1451,8 @@
       },
       "license": "GPL-2.0",
       "stars": 7997,
+      "licenseFingerprint": "aba3d5ccd7d1e904",
+      "shutdownNotice": null,
       "charts": {}
     },
     "pi-hole": {
@@ -1274,6 +1466,8 @@
       },
       "license": null,
       "stars": 63066,
+      "licenseFingerprint": "84e6b472f7518ce6",
+      "shutdownNotice": null,
       "charts": {}
     },
     "plausible": {
@@ -1287,6 +1481,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 30247,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "portainer": {
@@ -1300,6 +1496,8 @@
       },
       "license": "Zlib",
       "stars": 39077,
+      "licenseFingerprint": "444399c3da8f18f3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "postgres": {
@@ -1313,6 +1511,8 @@
       },
       "license": null,
       "stars": 23370,
+      "licenseFingerprint": "01ee107002f4fece",
+      "shutdownNotice": null,
       "charts": {}
     },
     "prometheus": {
@@ -1325,7 +1525,9 @@
         "byTopAuthor": 35
       },
       "license": "Apache-2.0",
-      "stars": 68475,
+      "stars": 68476,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "promtail": {
@@ -1339,6 +1541,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 29694,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {
         "promtail": {
           "latestVersion": "6.17.1",
@@ -1357,6 +1561,8 @@
       },
       "license": "Apache-2.0",
       "stars": 36195,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "rabbitmq": {
@@ -1370,6 +1576,8 @@
       },
       "license": null,
       "stars": 14023,
+      "licenseFingerprint": "b761c490516938c3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "readarr": {
@@ -1383,6 +1591,8 @@
       },
       "license": "GPL-3.0",
       "stars": 3455,
+      "licenseFingerprint": "41975f0c8346d1a3",
+      "shutdownNotice": "# Announcement: Retirement of Readarr",
       "charts": {}
     },
     "redis": {
@@ -1396,6 +1606,8 @@
       },
       "license": null,
       "stars": 78153,
+      "licenseFingerprint": "251cbe636aaf7932",
+      "shutdownNotice": null,
       "charts": {}
     },
     "rocketchat": {
@@ -1408,7 +1620,9 @@
         "byTopAuthor": 28
       },
       "license": null,
-      "stars": 46905,
+      "stars": 46906,
+      "licenseFingerprint": "afc05fb9c15e77d4",
+      "shutdownNotice": null,
       "charts": {}
     },
     "rustfs": {
@@ -1421,7 +1635,9 @@
         "byTopAuthor": 56
       },
       "license": "Apache-2.0",
-      "stars": 37591,
+      "stars": 37593,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "seaweedfs": {
@@ -1435,6 +1651,8 @@
       },
       "license": "Apache-2.0",
       "stars": 36787,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "sonarqube": {
@@ -1448,6 +1666,8 @@
       },
       "license": "LGPL-3.0",
       "stars": 11290,
+      "licenseFingerprint": "6dd40caccc9122f3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "stirling-pdf": {
@@ -1460,7 +1680,9 @@
         "byTopAuthor": 29
       },
       "license": null,
-      "stars": 100000,
+      "stars": 100001,
+      "licenseFingerprint": "87e7f4c806c6eef2",
+      "shutdownNotice": null,
       "charts": {}
     },
     "superset": {
@@ -1474,6 +1696,8 @@
       },
       "license": "Apache-2.0",
       "stars": 76155,
+      "licenseFingerprint": "70ae1c2e862900ee",
+      "shutdownNotice": null,
       "charts": {}
     },
     "synapse": {
@@ -1487,6 +1711,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 4906,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "syncthing": {
@@ -1499,7 +1725,9 @@
         "byTopAuthor": 64
       },
       "license": "MPL-2.0",
-      "stars": 92223,
+      "stars": 92225,
+      "licenseFingerprint": "ef53365fedc0a1df",
+      "shutdownNotice": null,
       "charts": {}
     },
     "tempo": {
@@ -1513,6 +1741,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 5640,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {
         "tempo": {
           "latestVersion": "1.24.4",
@@ -1535,6 +1765,8 @@
       },
       "license": null,
       "stars": 24012,
+      "licenseFingerprint": "2c0dea92bdb1771b",
+      "shutdownNotice": null,
       "charts": {}
     },
     "traefik": {
@@ -1548,6 +1780,8 @@
       },
       "license": "MIT",
       "stars": 66203,
+      "licenseFingerprint": "7eb92706f49a3aeb",
+      "shutdownNotice": null,
       "charts": {}
     },
     "typesense": {
@@ -1561,6 +1795,8 @@
       },
       "license": "GPL-3.0",
       "stars": 27299,
+      "licenseFingerprint": "216d554ec3702d2d",
+      "shutdownNotice": null,
       "charts": {}
     },
     "umami": {
@@ -1574,6 +1810,8 @@
       },
       "license": "MIT",
       "stars": 41082,
+      "licenseFingerprint": "4d66e7c92c83735c",
+      "shutdownNotice": null,
       "charts": {}
     },
     "uptime-kuma": {
@@ -1586,7 +1824,9 @@
         "byTopAuthor": 25
       },
       "license": "MIT",
-      "stars": 95975,
+      "stars": 95976,
+      "licenseFingerprint": "0639e2b4373c02fd",
+      "shutdownNotice": null,
       "charts": {}
     },
     "valkey": {
@@ -1600,6 +1840,8 @@
       },
       "license": "BSD-3-Clause",
       "stars": 28179,
+      "licenseFingerprint": "18fb1ebb12c5c5d2",
+      "shutdownNotice": null,
       "charts": {}
     },
     "vault": {
@@ -1613,6 +1855,8 @@
       },
       "license": null,
       "stars": 36726,
+      "licenseFingerprint": "52f3231fcccfe503",
+      "shutdownNotice": null,
       "charts": {}
     },
     "vaultwarden": {
@@ -1626,6 +1870,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 73388,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "velero": {
@@ -1639,6 +1885,8 @@
       },
       "license": "Apache-2.0",
       "stars": 10425,
+      "licenseFingerprint": "05b67e863a71c82a",
+      "shutdownNotice": null,
       "charts": {}
     },
     "watchtower": {
@@ -1652,6 +1900,8 @@
       },
       "license": "Apache-2.0",
       "stars": 24546,
+      "licenseFingerprint": "2167c24779b49467",
+      "shutdownNotice": "### ⚠️ This project is no longer maintained",
       "charts": {}
     },
     "weaviate": {
@@ -1665,6 +1915,8 @@
       },
       "license": null,
       "stars": 17021,
+      "licenseFingerprint": "1c071ee91385b885",
+      "shutdownNotice": null,
       "charts": {}
     },
     "wikijs": {
@@ -1678,6 +1930,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 29544,
+      "licenseFingerprint": "8cd23b5acc61cf19",
+      "shutdownNotice": null,
       "charts": {}
     },
     "woodpecker": {
@@ -1691,6 +1945,8 @@
       },
       "license": "Apache-2.0",
       "stars": 8463,
+      "licenseFingerprint": "ee1932feba8e303f",
+      "shutdownNotice": null,
       "charts": {}
     },
     "wordpress": {
@@ -1704,6 +1960,8 @@
       },
       "license": null,
       "stars": 21610,
+      "licenseFingerprint": "4daa7722aaad4f01",
+      "shutdownNotice": null,
       "charts": {}
     },
     "zabbix": {
@@ -1717,6 +1975,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 6729,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     },
     "zigbee2mqtt": {
@@ -1730,6 +1990,8 @@
       },
       "license": "GPL-3.0",
       "stars": 15963,
+      "licenseFingerprint": "41975f0c8346d1a3",
+      "shutdownNotice": null,
       "charts": {}
     },
     "zitadel": {
@@ -1743,6 +2005,8 @@
       },
       "license": "AGPL-3.0",
       "stars": 15923,
+      "licenseFingerprint": "3e6500ef9d88e7f0",
+      "shutdownNotice": null,
       "charts": {}
     }
   }
