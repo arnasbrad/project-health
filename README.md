@@ -1,3 +1,40 @@
 # Is this project dying?
 
-Created in [T3 Code](https://t3.codes).
+Checks the open source projects you deploy and tells you which are dead, which have
+restrictive licences, and what to move to. Every finding links to its source.
+
+## Use
+
+Needs Node 22.18 or newer and pnpm.
+
+```sh
+pnpm install
+pnpm check compose.yml                              # Docker Compose
+helm template ./chart | pnpm check -                # Helm
+kustomize build ./overlay | pnpm check -            # Kustomize
+GITHUB_TOKEN=$(gh auth token) pnpm collect          # save today's data
+```
+
+Helm and Kustomize files must be rendered first, because the images they deploy depend on
+values and overlays. `check` exits 1 if any project is dead, and 2 if it couldn't run.
+
+## Verdicts
+
+| Verdict | Meaning |
+|---|---|
+| Dead | The repository is archived, or its maintainers say it is discontinued |
+| Caution | The licence is restrictive, or there have been no commits for a year |
+| Healthy | Nothing above applies |
+| Unknown | No data has been collected yet |
+
+Commits coming mostly from one person are noted but don't change the verdict.
+
+## How it fits together
+
+`manifests` finds images in a file, `images` normalises their names, and `catalog` maps them
+to projects. `signals` collects GitHub data, `snapshots` keeps it per day, and `verdict`
+judges it. `check.ts` joins these up, and `report` prints the result.
+
+- **New file format:** add a `ManifestReader` in `src/manifests`.
+- **New project:** add an entry to `data/catalog.json`. Notices need a source, ideally the
+  project's own site or repository.

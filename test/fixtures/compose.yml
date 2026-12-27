@@ -1,0 +1,17 @@
+x-defaults: &defaults
+  restart: unless-stopped
+services:
+  storage:
+    <<: *defaults
+    image: minio/minio:latest
+  tables:
+    image: nocodb/nocodb:${NOCODB_TAG:-latest}
+  database:
+    image: postgres:16
+  cache:
+    image: memcached
+  web:
+    build: .
+    image: postgres
+  internal:
+    image: registry.example.com:5000/team/app:1.2
